@@ -10,8 +10,8 @@
     />
     <meta name="theme-color" content="#f5f4ee" />
     <link rel="manifest" href="./manifest.webmanifest" />
-    <link rel="icon" type="image/png" sizes="192x192" href="./images/favicon.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="./images/favicon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./images/logo-light.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./images/logo-light.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -34,7 +34,8 @@
     <header class="navbar">
       <div class="container navbar-inner">
         <a href="#top" class="brand" aria-label="House Of Bowls home">
-          <span class="brand-logo" aria-hidden="true">HOB</span>
+          <img class="brand-logo brand-logo-light" src="./images/logo-light.png" alt="" aria-hidden="true" />
+          <img class="brand-logo brand-logo-dark" src="./images/logo-dark.png" alt="" aria-hidden="true" />
           <span class="brand-name">House Of Bowls</span>
         </a>
 
@@ -101,7 +102,7 @@
           </p>
 
           <div class="hero-buttons">
-            <a href="#menu" class="btn btn-primary">Explore our bowls <span aria-hidden="true">↗</span></a>
+            <a href="#menu" class="btn btn-primary">Explore our bowls <span aria-hidden="true">→</span></a>
             <a href="#subscriptions" class="text-link">See meal plans <span aria-hidden="true">→</span></a>
           </div>
 
@@ -141,8 +142,8 @@
           </figure>
 
           <div class="info-strip">
-            <p><span>Morning</span><strong>7:00 – 11:00</strong></p>
-            <p><span>Evening</span><strong>5:00 – 11:00</strong></p>
+            <p><span>Morning</span><strong>7:00 – 11:00 AM</strong></p>
+            <p><span>Evening</span><strong>5:00 – 9:00 PM</strong></p>
             <p><span>Delivery</span><strong>Within 30 mins</strong></p>
           </div>
         </div>
@@ -199,7 +200,8 @@
     <footer class="footer">
       <div class="container footer-inner">
         <a href="#top" class="brand" aria-label="House Of Bowls, back to top">
-          <span class="brand-logo" aria-hidden="true">HOB</span>
+          <img class="brand-logo brand-logo-light" src="./images/logo-light.png" alt="" aria-hidden="true" />
+          <img class="brand-logo brand-logo-dark" src="./images/logo-dark.png" alt="" aria-hidden="true" />
           <span class="brand-name">House Of Bowls</span>
         </a>
         <p class="footer-note">Fresh bowls, made for your everyday.</p>
@@ -363,9 +365,27 @@
           </div>
           <p id="subscriptionDateHint" class="subscription-date-hint">
             Enter the date as DD-MM-YYYY.
-            <span id="subscriptionDateRange" class="subscription-date-range" aria-live="polite">Choose a plan to see its delivery period.</span>
+            <span id="subscriptionDateRange" class="subscription-date-range" aria-live="polite">Choose a plan to see its delivery dates.</span>
           </p>
         </div>
+        <fieldset id="subscriptionDaypartField" class="subscription-time-fieldset">
+          <legend>Delivery time <span aria-hidden="true">*</span></legend>
+          <div class="subscription-daypart-options">
+            <label class="subscription-time-choice">
+              <input type="radio" name="subscriptionDaypart" value="Morning" required />
+              <span>Morning</span>
+            </label>
+            <label class="subscription-time-choice">
+              <input type="radio" name="subscriptionDaypart" value="Evening" required />
+              <span>Evening</span>
+            </label>
+          </div>
+        </fieldset>
+        <fieldset id="subscriptionTimeSlotField" class="subscription-time-fieldset" aria-describedby="subscriptionTimeSlotHint" hidden disabled>
+          <legend>Choose a time slot <span aria-hidden="true">*</span></legend>
+          <div id="subscriptionTimeSlotOptions" class="subscription-slot-options"></div>
+          <p id="subscriptionTimeSlotHint" class="subscription-time-hint">This slot will apply to all delivery dates in the plan.</p>
+        </fieldset>
         <div class="subscription-date-help">
           <p>Need different dates? We can help customize your schedule on WhatsApp.</p>
           <a
@@ -712,10 +732,27 @@
         var subscriptionSpecialInstructions = document.getElementById("subscriptionSpecialInstructions");
         var subscriptionBowlField = document.getElementById("subscriptionBowlField");
         var subscriptionDateRange = document.getElementById("subscriptionDateRange");
+        var subscriptionDaypartField = document.getElementById("subscriptionDaypartField");
+        var subscriptionTimeSlotField = document.getElementById("subscriptionTimeSlotField");
+        var subscriptionTimeSlotOptions = document.getElementById("subscriptionTimeSlotOptions");
         var subscriptionNativeDatePicker = document.getElementById("subscriptionNativeDatePicker");
         var subscriptionDatePickerButton = document.getElementById("subscriptionDatePickerButton");
         var selectedPlan = null;
         var selectedBowl = "Oats Bowl";
+        var subscriptionDeliveryTimeSlots = {
+          Morning: [
+            "7:00 AM – 8:00 AM",
+            "8:00 AM – 9:00 AM",
+            "9:00 AM – 10:00 AM",
+            "10:00 AM – 11:00 AM",
+          ],
+          Evening: [
+            "5:00 PM – 6:00 PM",
+            "6:00 PM – 7:00 PM",
+            "7:00 PM – 8:00 PM",
+            "8:00 PM – 9:00 PM",
+          ],
+        };
         var dateInputFormatter = new Intl.DateTimeFormat("en-CA", {
           calendar: "iso8601",
           numberingSystem: "latn",
@@ -903,14 +940,40 @@
           var dateRange = getSelectedDateRange();
           if (!dateRange) {
             subscriptionDateRange.textContent = selectedPlan
-              ? "Enter a valid subscription start date to see your delivery period."
-              : "Choose a plan to see its delivery period.";
+              ? "Enter a valid subscription start date to see your delivery dates."
+              : "Choose a plan to see its delivery dates.";
             return;
           }
           subscriptionDateRange.textContent =
-            "Delivery period: " + formatSubscriptionDate(dateRange.startDate) +
+            "Delivery dates: " + formatSubscriptionDate(dateRange.startDate) +
             " to " + formatSubscriptionDate(dateRange.endDate);
           updateWhatsAppLink();
+        }
+
+        function renderSubscriptionTimeSlots(daypart) {
+          while (subscriptionTimeSlotOptions.firstChild) {
+            subscriptionTimeSlotOptions.removeChild(subscriptionTimeSlotOptions.firstChild);
+          }
+
+          var timeSlots = subscriptionDeliveryTimeSlots[daypart];
+          subscriptionTimeSlotField.hidden = !timeSlots;
+          subscriptionTimeSlotField.disabled = !timeSlots;
+          if (!timeSlots) return;
+
+          timeSlots.forEach(function (timeSlot) {
+            var choice = document.createElement("label");
+            choice.className = "subscription-time-choice";
+            var input = document.createElement("input");
+            input.type = "radio";
+            input.name = "subscriptionTimeSlot";
+            input.value = timeSlot;
+            input.required = true;
+            var label = document.createElement("span");
+            label.textContent = timeSlot;
+            choice.appendChild(input);
+            choice.appendChild(label);
+            subscriptionTimeSlotOptions.appendChild(choice);
+          });
         }
 
         function validateSubscriptionStartDate() {
@@ -968,20 +1031,27 @@
           var endDate = dateRange.endDate;
           var address = sanitizeCustomerText(subscriptionCustomerAddress.value);
           var specialInstructions = sanitizeCustomerText(subscriptionSpecialInstructions.value);
+          var selectedDaypart = subscriptionForm.querySelector('input[name="subscriptionDaypart"]:checked');
+          var selectedTimeSlot = subscriptionForm.querySelector('input[name="subscriptionTimeSlot"]:checked');
 
           var chosenBowl = subscriptionBowlField.disabled ? "" : selectedBowl;
           var message = [
-            "Hi House Of Bowls! I would like to start a subscription.",
+            "Hi HOB! I would like to start a subscription.\n",
             "Name: " + subscriptionCustomerName.value.trim(),
             "Phone: +91 " + subscriptionCustomerPhone.value.trim(),
             "Address: " + address,
             specialInstructions ? "Add-ons & Special Instructions: " + specialInstructions : "",
+
+            "\nPlan details:",
             "Plan: " + selectedPlan.name,
             chosenBowl ? "Bowl: " + chosenBowl : "",
             "Duration: " + selectedPlan.duration + " days (" + selectedPlan.period + ")",
-            "Price: " + selectedPlan.price,
-            "Delivery dates (IST): from " + formatSubscriptionDate(startDate) +
+            "Delivery dates: from " + formatSubscriptionDate(startDate) +
               " to " + formatSubscriptionDate(endDate),
+            selectedDaypart && selectedTimeSlot
+              ? "Delivery time: " + selectedDaypart.value + ", " + selectedTimeSlot.value + " (all delivery dates)"
+              : "",
+            "Price: " + selectedPlan.price,
           ].filter(Boolean).join("\n");
           subscriptionWhatsAppLink.href =
             "https://wa.me/918296196499?text=" + encodeURIComponent(message);
@@ -991,6 +1061,10 @@
             selectedPlan.name + " (" + selectedPlan.duration + " days, " + selectedPlan.period + ").";
           if (chosenBowl) {
             customizationMessage += " Bowl: " + chosenBowl + ".";
+          }
+          if (selectedDaypart && selectedTimeSlot) {
+            customizationMessage +=
+              " Preferred delivery time: " + selectedDaypart.value + ", " + selectedTimeSlot.value + ".";
           }
           subscriptionCustomDatesLink.href =
             "https://wa.me/918296196499?text=" + encodeURIComponent(customizationMessage);
@@ -1097,6 +1171,13 @@
           validateSubscriptionStartDate();
           updateSelectedDates();
         });
+        subscriptionDaypartField.addEventListener("change", function (event) {
+          if (event.target.matches('input[name="subscriptionDaypart"]')) {
+            renderSubscriptionTimeSlots(event.target.value);
+            updateWhatsAppLink();
+          }
+        });
+        subscriptionTimeSlotOptions.addEventListener("change", updateWhatsAppLink);
         [subscriptionCustomerName, subscriptionCustomerPhone].forEach(function (field) {
           field.addEventListener("input", updateWhatsAppLink);
           field.addEventListener("change", updateWhatsAppLink);
