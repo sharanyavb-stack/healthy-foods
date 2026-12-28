@@ -1,1242 +1,1181 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>House Of Bowls | Goodness in Every Bowl</title>
-    <meta
-      name="description"
-      content="House Of Bowls (HOB) — Fresh, high-protein bowls crafted daily, delivered on your schedule"
-    />
-    <meta name="theme-color" content="#f5f4ee" />
-    <link rel="manifest" href="./manifest.webmanifest" />
-    <link rel="icon" type="image/png" sizes="192x192" href="./images/logo-light.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="./images/logo-light.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./styles.css" />
-    <script>
-      (function () {
-        try {
-          document.documentElement.classList.toggle(
-            "dark",
-            localStorage.getItem("hob_simple_theme") === "dark"
-          );
-        } catch (e) {}
-      })();
-    </script>
-  </head>
-  <body>
-    <header class="navbar">
-      <div class="container navbar-inner">
-        <a href="#top" class="brand" aria-label="House Of Bowls home">
-          <img class="brand-logo brand-logo-light" src="./images/logo-light.png" alt="" aria-hidden="true" />
-          <img class="brand-logo brand-logo-dark" src="./images/logo-dark.png" alt="" aria-hidden="true" />
-          <span class="brand-name">House Of Bowls</span>
-        </a>
+<!doctype html <html lang="en">
 
-        <nav class="nav-links" aria-label="Main navigation">
-          <a href="#menu">The bowls</a>
-          <a href="#subscriptions">Subscriptions</a>
-        </nav>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>House of Bowls | Goodness in Every Bowl</title>
+  <meta name="description"
+    content="House of Bowls (HOB) — Fresh, high-protein bowls crafted daily, delivered on your schedule" />
+  <meta name="theme-color" content="#f5f4ee" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./images/logo-light.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./images/logo-light.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script>
+    (function () {
+      try {
+        document.documentElement.classList.toggle(
+          "dark",
+          localStorage.getItem("hob_simple_theme") === "dark"
+        );
+      } catch (e) { }
+    })();
+  </script>
+</head>
 
-        <div class="nav-actions">
-          <a
-            href="https://wa.me/918296196499?text=Hi%20House%20Of%20Bowls!%20I%20would%20like%20to%20order%20or%20ask%20about%20your%20bowls."
-            target="_blank"
-            rel="noopener noreferrer"
-            class="icon-btn wa"
-            aria-label="Chat on WhatsApp (8296196499)"
-            title="WhatsApp: +91 8296196499"
-          >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .1 5.37.1 11.96c0 2.11.55 4.17 1.6 5.98L0 24l6.24-1.64a11.92 11.92 0 0 0 5.82 1.49h.01c6.59 0 11.96-5.37 11.96-11.96 0-3.2-1.25-6.2-3.51-8.41ZM12.07 21.8h-.01a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-3.7.97.99-3.61-.24-.37a9.89 9.89 0 0 1-1.52-5.23c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.84-9.91 9.84Zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
-            </svg>
-          </a>
-          <a
-            href="https://www.instagram.com/houseofbowls_hob/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="icon-btn ig"
-            aria-label="Follow @houseofbowls_hob on Instagram"
-            title="Instagram: @houseofbowls_hob"
-          >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
-              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
-            </svg>
-          </a>
-          <button
-            type="button"
-            id="themeToggle"
-            class="icon-btn"
-            aria-label="Toggle light or dark theme"
-            title="Toggle theme"
-          >
-            <svg id="themeIconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="4"/>
-              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
-            </svg>
-            <svg id="themeIconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-            </svg>
-          </button>
-        </div>
-      </div>
-    </header>
-
-    <main id="top">
-      <!-- Simple Centered Hero -->
-      <section class="hero">
-        <div class="container hero-content">
-          <p class="eyebrow">Goodness in Every Bowl</p>
-          <h1>House Of <span>Bowls</span></h1>
-          <p class="hero-desc">
-            Thoughtfully made in small batches with wholesome ingredients and no
-            preservatives. Fresh, nourishing food, delivered on your schedule.
-          </p>
-
-          <div class="hero-buttons">
-            <a href="#menu" class="btn btn-primary">Explore our bowls <span aria-hidden="true">→</span></a>
-            <a href="#subscriptions" class="text-link">See meal plans <span aria-hidden="true">→</span></a>
-          </div>
-
-          <div class="hero-social">
-            <a
-              href="https://wa.me/918296196499?text=Hi%20House%20Of%20Bowls!%20I%20would%20like%20to%20order%20or%20ask%20about%20your%20bowls."
-              target="_blank"
-              rel="noopener noreferrer"
-              class="pill-social wa"
-            >
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .1 5.37.1 11.96c0 2.11.55 4.17 1.6 5.98L0 24l6.24-1.64a11.92 11.92 0 0 0 5.82 1.49h.01c6.59 0 11.96-5.37 11.96-11.96 0-3.2-1.25-6.2-3.51-8.41ZM12.07 21.8h-.01a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-3.7.97.99-3.61-.24-.37a9.89 9.89 0 0 1-1.52-5.23c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.84-9.91 9.84Zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
-              </svg>
-              <span>WhatsApp &middot; 8296196499</span>
-            </a>
-            <a
-              href="https://www.instagram.com/houseofbowls_hob/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="pill-social ig"
-            >
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
-                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
-              </svg>
-              <span>@houseofbowls_hob</span>
-            </a>
-          </div>
-
-          <figure class="hero-art">
-            <img src="./images/hero-salad.png" alt="A freshly prepared, colorful salad bowl" fetchpriority="high" />
-            <figcaption>
-              <span>Good food, made thoughtfully.</span>
-              <span>Fresh every day</span>
-            </figcaption>
-          </figure>
-
-          <div class="info-strip">
-            <p><span>Morning</span><strong>7:00 – 11:00 AM</strong></p>
-            <p><span>Evening</span><strong>5:00 – 9:00 PM</strong></p>
-            <p><span>Delivery</span><strong>Within 30 mins</strong></p>
-          </div>
-        </div>
-      </section>
-
-      <!-- Menu Section -->
-      <section id="menu" class="section">
-        <div class="container">
-          <div class="section-header">
-            <p class="section-kicker">Fresh Daily Lineup</p>
-            <h2>Explore Our Bowls</h2>
-            <p>Get to know each bowl and the fresh ingredients that go into it.</p>
-          </div>
-
-          <div class="menu-grid" id="menuGrid"></div>
-        </div>
-      </section>
-
-      <!-- Subscriptions Section -->
-      <section id="subscriptions" class="section section-alt">
-        <div class="container">
-          <div class="section-header">
-            <p class="section-kicker">Healthy Meal Subscription</p>
-            <h2>Weekly &amp; Monthly Plans</h2>
-            <p>Choose a bowl plan and start date. Your delivery dates will be ready to send on WhatsApp.</p>
-          </div>
-
-          <div class="plans-grid" id="subscriptionPlansGrid"></div>
-
-          <div class="benefits-row">
-            <div class="benefit-chip">Delivered Fresh Daily</div>
-            <div class="benefit-chip">Flexible Pause &amp; Resume</div>
-            <div class="benefit-chip">No Delivery Charges</div>
-            <div class="benefit-chip">100% Wholesome Ingredients</div>
-          </div>
-
-          <div class="sub-cta">
-            <a
-              href="https://wa.me/918296196499?text=Hi%20House%20Of%20Bowls!%20I%20would%20like%20to%20discuss%20a%20custom%20meal%20subscription."
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-wa"
-            >
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .1 5.37.1 11.96c0 2.11.55 4.17 1.6 5.98L0 24l6.24-1.64a11.92 11.92 0 0 0 5.82 1.49h.01c6.59 0 11.96-5.37 11.96-11.96 0-3.2-1.25-6.2-3.51-8.41ZM12.07 21.8h-.01a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-3.7.97.99-3.61-.24-.37a9.89 9.89 0 0 1-1.52-5.23c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.84-9.91 9.84Zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
-              </svg>
-              <span>Need a custom plan? Chat with us</span>
-            </a>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <div class="container footer-inner">
-        <a href="#top" class="brand" aria-label="House Of Bowls, back to top">
-          <img class="brand-logo brand-logo-light" src="./images/logo-light.png" alt="" aria-hidden="true" />
-          <img class="brand-logo brand-logo-dark" src="./images/logo-dark.png" alt="" aria-hidden="true" />
-          <span class="brand-name">House Of Bowls</span>
-        </a>
-        <p class="footer-note">Fresh bowls, made for your everyday.</p>
-        <div class="footer-links">
-          <a href="https://wa.me/918296196499" target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span></a>
-          <a href="https://www.instagram.com/houseofbowls_hob/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </footer>
-
-    <!-- Floating Quick-Connect Buttons -->
-    <div class="floating-dock">
-      <a
-        href="https://www.instagram.com/houseofbowls_hob/"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="float-btn ig"
-        aria-label="Follow @houseofbowls_hob on Instagram"
-        title="Instagram: @houseofbowls_hob"
-      >
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
-          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-          <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
-        </svg>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#top" class="brand" aria-label="House of Bowls home">
+        <img class="brand-logo brand-logo-light" src="./images/logo-light.png" alt="" aria-hidden="true" />
+        <img class="brand-logo brand-logo-dark" src="./images/logo-dark.png" alt="" aria-hidden="true" />
+        <span class="brand-name">House of <span class="brand-name-main">Bowls</span></span>
       </a>
-      <a
-        href="https://wa.me/918296196499?text=Hi%20House%20Of%20Bowls!%20I%20would%20like%20to%20order%20or%20ask%20about%20your%20bowls."
-        target="_blank"
-        rel="noopener noreferrer"
-        class="float-btn wa"
-        aria-label="Chat on WhatsApp (8296196499)"
-        title="WhatsApp: +91 8296196499"
-      >
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .1 5.37.1 11.96c0 2.11.55 4.17 1.6 5.98L0 24l6.24-1.64a11.92 11.92 0 0 0 5.82 1.49h.01c6.59 0 11.96-5.37 11.96-11.96 0-3.2-1.25-6.2-3.51-8.41ZM12.07 21.8h-.01a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-3.7.97.99-3.61-.24-.37a9.89 9.89 0 0 1-1.52-5.23c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.84-9.91 9.84Zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
-        </svg>
-      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#menu">The bowls</a>
+        <a href="#subscriptions">Subscriptions</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://wa.me/918296196499?text=Hi%20HOB!%20I%20would%20like%20to%20order%20or%20ask%20about%20your%20bowls."
+          target="_blank" rel="noopener noreferrer" class="icon-btn wa" aria-label="Chat on WhatsApp (8296196499)"
+          title="WhatsApp: +91 8296196499">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .1 5.37.1 11.96c0 2.11.55 4.17 1.6 5.98L0 24l6.24-1.64a11.92 11.92 0 0 0 5.82 1.49h.01c6.59 0 11.96-5.37 11.96-11.96 0-3.2-1.25-6.2-3.51-8.41ZM12.07 21.8h-.01a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-3.7.97.99-3.61-.24-.37a9.89 9.89 0 0 1-1.52-5.23c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.84-9.91 9.84Zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z" />
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/houseofbowls_hob/" target="_blank" rel="noopener noreferrer"
+          class="icon-btn ig" aria-label="Follow @houseofbowls_hob on Instagram" title="Instagram: @houseofbowls_hob">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+          </svg>
+        </a>
+        <button type="button" id="themeToggle" class="icon-btn" aria-label="Toggle light or dark theme"
+          title="Toggle theme">
+          <svg id="themeIconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg id="themeIconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+      </div>
     </div>
+  </header>
 
-    <dialog id="subscriptionDialog" class="subscription-dialog" aria-labelledby="subscriptionDialogTitle" aria-describedby="subscriptionDialogPrice">
-      <div class="subscription-dialog-header">
-        <div class="subscription-dialog-heading">
-          <p id="subscriptionSelectedTerm" class="subscription-dialog-kicker"></p>
-          <h2 id="subscriptionDialogTitle"><span id="subscriptionSelectedPlan"></span></h2>
-          <div id="subscriptionDialogPrice" class="subscription-dialog-price" role="group" aria-label="Plan pricing">
-            <span id="subscriptionOriginalPriceItem" class="subscription-dialog-price-item" hidden>
-              <span class="subscription-dialog-price-label">Total:</span>
-              <s id="subscriptionSelectedOriginalPrice"></s>
-            </span>
-            <span class="subscription-dialog-price-item">
-              <strong id="subscriptionSelectedPrice"></strong>
-            </span>
-            <span id="subscriptionSelectedDiscount" class="subscription-dialog-discount" hidden></span>
-          </div>
-        </div>
-        <form method="dialog">
-          <button type="submit" class="subscription-dialog-close" aria-label="Close subscription options">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-              <path d="m6 6 12 12M18 6 6 18"/>
-            </svg>
-          </button>
-        </form>
-      </div>
-      <form id="subscriptionForm" class="subscription-form" aria-labelledby="subscriptionDialogTitle">
-        <div class="subscription-contact-fields">
-          <div class="subscription-form-field">
-            <label for="subscriptionCustomerName">Full name <span aria-hidden="true">*</span></label>
-            <input type="text" id="subscriptionCustomerName" name="name" autocomplete="name" maxlength="100" required autofocus />
-          </div>
-          <div class="subscription-form-field">
-            <label for="subscriptionCustomerPhone">Contact number <span aria-hidden="true">*</span></label>
-            <div class="subscription-phone-input">
-              <span class="subscription-phone-prefix" aria-hidden="true">+91</span>
-              <input
-                type="tel"
-                id="subscriptionCustomerPhone"
-                name="phone"
-                autocomplete="tel-national"
-                inputmode="numeric"
-                pattern="[0-9]{10}"
-                minlength="10"
-                maxlength="10"
-                aria-describedby="subscriptionCustomerPhoneHint"
-                title="Enter exactly 10 digits. The +91 country code is already set."
-                required
-              />
-            </div>
-          </div>
-          <div class="subscription-form-field subscription-address-field">
-            <label for="subscriptionCustomerAddress">Full address <span aria-hidden="true">*</span></label>
-            <textarea id="subscriptionCustomerAddress" name="address" autocomplete="street-address" rows="3" maxlength="300" aria-describedby="subscriptionCustomerAddressHint" required></textarea>
-            <p id="subscriptionCustomerAddressHint" class="subscription-form-hint">Maximum 300 characters. Plain text only.</p>
-          </div>
-          <div class="subscription-form-field subscription-address-field">
-            <label for="subscriptionSpecialInstructions">Add-ons &amp; Special Instructions <span>(optional)</span></label>
-            <textarea
-              id="subscriptionSpecialInstructions"
-              name="specialInstructions"
-              rows="3"
-              maxlength="250"
-              aria-describedby="subscriptionSpecialInstructionsHint"
-              placeholder="Delivery instructions, No onion, gate code etc."
-            ></textarea>
-            <p id="subscriptionSpecialInstructionsHint" class="subscription-form-hint">Maximum 250 characters. Plain text only.</p>
-          </div>
-        </div>
-        <fieldset id="subscriptionBowlField" class="subscription-bowl-field" hidden disabled>
-          <legend>Choose your bowl</legend>
-          <p>One bowl for every delivery date. The selected plan price applies.</p>
-          <div class="subscription-bowl-options">
-            <label class="subscription-bowl-choice">
-              <input type="radio" name="subscriptionBowl" value="Oats Bowl" checked />
-              <span>Oats bowl</span>
-            </label>
-            <label class="subscription-bowl-choice">
-              <input type="radio" name="subscriptionBowl" value="Sprouts Bowl" />
-              <span>Sprouts bowl</span>
-            </label>
-            <label class="subscription-bowl-choice">
-              <input type="radio" name="subscriptionBowl" value="Fruit Bowl" />
-              <span>Fruit bowl</span>
-            </label>
-          </div>
-        </fieldset>
-        <div class="subscription-date-field">
-          <label for="subscriptionStartDate">Subscription start date <span aria-hidden="true">*</span></label>
-          <div class="subscription-date-control">
-            <input
-              type="text"
-              id="subscriptionStartDate"
-              name="startDate"
-              inputmode="numeric"
-              autocomplete="off"
-              placeholder="DD-MM-YYYY"
-              pattern="(0[1-9]|[12][0-9]|3[01])-(0[1-9]|1[0-2])-[0-9]{4}"
-              maxlength="10"
-              aria-describedby="subscriptionDateHint"
-              title="Enter a valid date as DD-MM-YYYY, at least two days from today."
-              required
-            />
-            <button
-              id="subscriptionDatePickerButton"
-              class="subscription-date-picker"
-              type="button"
-              aria-label="Choose subscription start date"
-              aria-controls="subscriptionNativeDatePicker"
-            >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="5" width="18" height="16" rx="2"/>
-                <path d="M16 3v4M8 3v4M3 10h18"/>
-              </svg>
-            </button>
-            <input
-              type="date"
-              id="subscriptionNativeDatePicker"
-              class="subscription-native-date-picker"
-              tabindex="-1"
-              aria-hidden="true"
-            />
-          </div>
-          <p id="subscriptionDateHint" class="subscription-date-hint">
-            Enter the date as DD-MM-YYYY.
-            <span id="subscriptionDateRange" class="subscription-date-range" aria-live="polite">Choose a plan to see its delivery dates.</span>
-          </p>
-        </div>
-        <fieldset id="subscriptionDaypartField" class="subscription-time-fieldset">
-          <legend>Delivery time <span aria-hidden="true">*</span></legend>
-          <div class="subscription-daypart-options">
-            <label class="subscription-time-choice">
-              <input type="radio" name="subscriptionDaypart" value="Morning" required />
-              <span>Morning</span>
-            </label>
-            <label class="subscription-time-choice">
-              <input type="radio" name="subscriptionDaypart" value="Evening" required />
-              <span>Evening</span>
-            </label>
-          </div>
-        </fieldset>
-        <fieldset id="subscriptionTimeSlotField" class="subscription-time-fieldset" aria-describedby="subscriptionTimeSlotHint" hidden disabled>
-          <legend>Choose a time slot <span aria-hidden="true">*</span></legend>
-          <div id="subscriptionTimeSlotOptions" class="subscription-slot-options"></div>
-          <p id="subscriptionTimeSlotHint" class="subscription-time-hint">This slot will apply to all delivery dates in the plan.</p>
-        </fieldset>
-        <div class="subscription-date-help">
-          <p>Need different dates? We can help customize your schedule on WhatsApp.</p>
-          <a
-            id="subscriptionCustomDatesLink"
-            class="subscription-custom-link"
-            href="https://wa.me/918296196499"
-            target="_blank"
-            rel="noopener noreferrer"
-          >Contact us on WhatsApp</a>
-        </div>
-      </form>
-      <div class="subscription-dialog-actions">
-        <a
-          id="subscriptionWhatsAppLink"
-          class="btn btn-primary subscription-submit"
-          href="https://wa.me/918296196499"
-          target="_blank"
-          rel="noopener noreferrer"
-        >Continue to WhatsApp</a>
-      </div>
-    </dialog>
+  <main id="top">
+    <!-- Simple Centered Hero -->
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">Goodness in Every Bowl</p>
+        <h1>House of <span>Bowls</span></h1>
+        <p class="hero-desc">
+          Thoughtfully made in small batches with wholesome ingredients and no
+          preservatives. Fresh, nourishing food, delivered on your schedule.
+        </p>
 
-    <dialog id="menuDetailsDialog" class="menu-dialog" aria-labelledby="menuDialogTitle">
-      <div class="menu-dialog-shell">
-        <form method="dialog" class="menu-dialog-close-form">
-          <button type="submit" class="menu-dialog-close" aria-label="Close bowl details" autofocus>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-              <path d="m6 6 12 12M18 6 6 18"/>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-primary">Explore our bowls <span aria-hidden="true">→</span></a>
+          <a href="#subscriptions" class="text-link">See Subscription Plans <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="hero-social">
+          <a href="https://wa.me/918296196499?text=Hi%20HOB!%20I%20would%20like%20to%20order%20or%20ask%20about%20your%20bowls."
+            target="_blank" rel="noopener noreferrer" class="pill-social wa">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .1 5.37.1 11.96c0 2.11.55 4.17 1.6 5.98L0 24l6.24-1.64a11.92 11.92 0 0 0 5.82 1.49h.01c6.59 0 11.96-5.37 11.96-11.96 0-3.2-1.25-6.2-3.51-8.41ZM12.07 21.8h-.01a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-3.7.97.99-3.61-.24-.37a9.89 9.89 0 0 1-1.52-5.23c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.84-9.91 9.84Zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z" />
             </svg>
-          </button>
-        </form>
-        <figure class="menu-dialog-media">
-          <img id="menuDialogImage" class="menu-dialog-image" src="" alt="" />
+            <span>WhatsApp &middot; +91 8296196499</span>
+          </a>
+          <a href="https://www.instagram.com/houseofbowls_hob/" target="_blank" rel="noopener noreferrer"
+            class="pill-social ig">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+            </svg>
+            <span>@houseofbowls_hob</span>
+          </a>
+        </div>
+
+        <figure class="hero-art">
+          <img src="./images/hero-salad.png" alt="A freshly prepared, colorful salad bowl" fetchpriority="high" />
+          <figcaption>
+            <span>Good food, made thoughtfully.</span>
+            <span>Fresh every day</span>
+          </figcaption>
         </figure>
-        <div class="menu-dialog-content">
-          <p class="menu-dialog-kicker">Fresh daily lineup</p>
-          <h1 id="menuDialogTitle"></h1>
-          <div class="menu-dialog-meta">
-            <span class="diet-pill">
-              <span id="menuDialogDietDot" class="diet-dot" aria-hidden="true"></span>
-              <span id="menuDialogDiet"></span>
-            </span>
-            <span id="menuDialogProtein" class="menu-stat"></span>
-            <span id="menuDialogCalories" class="menu-stat"></span>
-          </div>
-          <h2>Ingredients</h2>
-          <ul id="menuDialogIngredients" class="menu-dialog-ingredients"></ul>
+
+        <div class="info-strip">
+          <p><span>Morning</span><strong>7:00 – 11:00 AM</strong></p>
+          <p><span>Evening</span><strong>5:00 – 9:00 PM</strong></p>
+          <p><span>Delivery</span><strong>Within 30 mins</strong></p>
         </div>
       </div>
-    </dialog>
+    </section>
 
-    <script>
-      (function () {
-        var menuItems = [
-          {
-            title: "Egg Salad Bowl",
-            image: "./images/bowl-egg.jpg",
-            diet: "egg",
-            protein: 25,
-            calories: 380,
-            ingredients: [
-              "2 Boiled Eggs",
-              "Baby Romaine",
-              "Sweet Golden Corn",
-              "Cucumber",
-              "Cherry Tomatoes",
-              "Roasted Peanuts",
-            ],
-          },
-          {
-            title: "Paneer Salad Bowl",
-            image: "./images/bowl-paneer.jpg",
-            diet: "veg",
-            protein: 24,
-            calories: 400,
-            ingredients: [
-              "Grilled Paneer Cubes",
-              "Crisp Lettuce",
-              "Sweet Corn",
-              "Roasted Peanuts",
-              "Tomatoes",
-              "Bell Peppers",
-            ],
-          },
-          {
-            title: "Chicken Salad Bowl",
-            image: "./images/bowl-chicken.jpg",
-            diet: "nonveg",
-            protein: 34,
-            calories: 480,
-            ingredients: [
-              "Grilled Chicken Breast",
-              "Spiced Chickpeas",
-              "Cabbage",
-              "Crisp Lettuce",
-              "Sweet Corn",
-              "Tomatoes",
-              "Cucumber",
-            ],
-          },
-          {
-            title: "Veg Salad Bowl",
-            image: "./images/bowl-veggies.jpg",
-            diet: "veg",
-            protein: 13,
-            calories: 290,
-            ingredients: [
-              "Baby Greens",
-              "Broccoli Florets",
-              "Bell Peppers",
-              "Sweet Corn",
-              "Cucumber",
-              "Carrots & Pumpkin Seeds",
-            ],
-          },
-          {
-            title: "Sprouts Bowl",
-            image: "./images/bowl-sprouts.jpg",
-            diet: "veg",
-            protein: 18,
-            calories: 320,
-            ingredients: [
-              "Green Moong Sprouts",
-              "Kala Chana Sprouts",
-              "Pomegranate",
-              "Cucumber",
-              "Tomatoes",
-              "Fresh Coriander",
-            ],
-          },
-          {
-            title: "Fruit Bowl",
-            image: "./images/bowl-fruits.jpg",
-            diet: "veg",
-            protein: 4,
-            calories: 192,
-            ingredients: [
-              "Watermelon",
-              "Pineapple",
-              "Apple",
-              "Kiwi",
-              "Mango (Seasonal)",
-              "Strawberries",
-              "Blueberries",
-            ],
-          },
-          {
-            title: "Oats Bowl",
-            image: "./images/bowl-oats.jpg",
-            diet: "veg",
-            protein: 12,
-            calories: 290,
-            ingredients: [
-              "Creamy Overnight Oats",
-              "Chia Seeds",
-              "Fresh Banana",
-              "Strawberries",
-              "Blueberries",
-              "Pomegranate",
-              "Honey",
-            ],
-          },
-        ];
-        var menuGrid = document.getElementById("menuGrid");
-        var menuDetailsDialog = document.getElementById("menuDetailsDialog");
-        var menuDialogImage = document.getElementById("menuDialogImage");
-        var menuDialogTitle = document.getElementById("menuDialogTitle");
-        var menuDialogDietDot = document.getElementById("menuDialogDietDot");
-        var menuDialogDiet = document.getElementById("menuDialogDiet");
-        var menuDialogProtein = document.getElementById("menuDialogProtein");
-        var menuDialogCalories = document.getElementById("menuDialogCalories");
-        var menuDialogIngredients = document.getElementById("menuDialogIngredients");
-        var dietLabels = {
-          egg: "Egg",
-          veg: "Vegetarian",
-          nonveg: "Non-vegetarian",
-        };
-        var dietCardLabels = {
-          egg: "Egg",
-          veg: "Veg",
-          nonveg: "Non-veg",
-        };
+    <!-- Menu Section -->
+    <section id="menu" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Fresh Daily Lineup</p>
+          <h2>Explore Our Bowls</h2>
+          <p>Get to know each bowl and the fresh ingredients that go into it.</p>
+        </div>
 
-        menuItems.forEach(function (item) {
-          var card = document.createElement("article");
-          card.className = "menu-card";
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
 
-          var imageWrap = document.createElement("div");
-          imageWrap.className = "menu-img-wrap";
-          var image = document.createElement("img");
-          image.src = item.image;
-          image.alt = item.title;
-          image.loading = "lazy";
-          imageWrap.appendChild(image);
-          card.appendChild(imageWrap);
+    <!-- Subscriptions Section -->
+    <section id="subscriptions" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Healthy Meal Subscription</p>
+          <h2>Weekly &amp; Monthly Plans</h2>
+          <p>Choose a bowl plan and start date. Your delivery dates will be ready to send on WhatsApp.</p>
+        </div>
 
-          var body = document.createElement("div");
-          body.className = "menu-body";
+        <div class="plans-grid" id="subscriptionPlansGrid"></div>
 
-          var meta = document.createElement("div");
-          meta.className = "menu-meta";
-          var diet = document.createElement("span");
-          diet.className = "diet-pill";
-          var dietDot = document.createElement("span");
-          dietDot.className = "diet-dot " + item.diet;
-          dietDot.setAttribute("aria-hidden", "true");
-          diet.appendChild(dietDot);
-          diet.appendChild(document.createTextNode(dietCardLabels[item.diet]));
+        <div class="benefits-row">
+          <div class="benefit-chip">Delivered Fresh Daily</div>
+          <div class="benefit-chip">Flexible Pause &amp; Resume</div>
+          <div class="benefit-chip">No Delivery Charges</div>
+          <div class="benefit-chip">100% Wholesome Ingredients</div>
+        </div>
 
-          var protein = document.createElement("span");
-          protein.className = "menu-stat";
-          protein.textContent = item.protein + "g protein";
-          var calories = document.createElement("span");
-          calories.className = "menu-stat";
-          calories.textContent = item.calories + " kcal";
-          meta.appendChild(diet);
-          meta.appendChild(protein);
-          meta.appendChild(calories);
-          body.appendChild(meta);
+        <div class="sub-cta">
+          <a href="https://wa.me/918296196499?text=Hi%20HOB!%20I%20would%20like%20to%20discuss%20a%20custom%20meal%20subscription."
+            target="_blank" rel="noopener noreferrer" class="btn btn-wa">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .1 5.37.1 11.96c0 2.11.55 4.17 1.6 5.98L0 24l6.24-1.64a11.92 11.92 0 0 0 5.82 1.49h.01c6.59 0 11.96-5.37 11.96-11.96 0-3.2-1.25-6.2-3.51-8.41ZM12.07 21.8h-.01a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-3.7.97.99-3.61-.24-.37a9.89 9.89 0 0 1-1.52-5.23c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.84-9.91 9.84Zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z" />
+            </svg>
+            <span>Need a custom plan? Chat with us</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-          var title = document.createElement("h3");
-          title.className = "menu-title";
-          title.textContent = item.title;
-          body.appendChild(title);
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#top" class="brand" aria-label="House of Bowls, back to top">
+        <img class="brand-logo brand-logo-light" src="./images/logo-light.png" alt="" aria-hidden="true" />
+        <img class="brand-logo brand-logo-dark" src="./images/logo-dark.png" alt="" aria-hidden="true" />
+        <span class="brand-name">House of Bowls</span>
+      </a>
+      <p class="footer-note">Fresh bowls, made for your everyday.</p>
+      <div class="footer-links">
+        <a href="https://wa.me/918296196499" target="_blank" rel="noopener noreferrer">WhatsApp <span
+            aria-hidden="true">↗</span></a>
+        <a href="https://www.instagram.com/houseofbowls_hob/" target="_blank" rel="noopener noreferrer">Instagram <span
+            aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </footer>
 
-          var ingredientsTitle = document.createElement("h4");
-          ingredientsTitle.className = "menu-ingredients-title";
-          body.appendChild(ingredientsTitle);
+  <!-- Floating Quick-Connect Buttons -->
+  <div class="floating-dock">
+    <a href="https://www.instagram.com/houseofbowls_hob/" target="_blank" rel="noopener noreferrer" class="float-btn ig"
+      aria-label="Follow @houseofbowls_hob on Instagram" title="Instagram: @houseofbowls_hob">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+      </svg>
+    </a>
+    <a href="https://wa.me/918296196499?text=Hi%20HOB!%20I%20would%20like%20to%20order%20or%20ask%20about%20your%20bowls."
+      target="_blank" rel="noopener noreferrer" class="float-btn wa" aria-label="Chat on WhatsApp (8296196499)"
+      title="WhatsApp: +91 8296196499">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path
+          d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .1 5.37.1 11.96c0 2.11.55 4.17 1.6 5.98L0 24l6.24-1.64a11.92 11.92 0 0 0 5.82 1.49h.01c6.59 0 11.96-5.37 11.96-11.96 0-3.2-1.25-6.2-3.51-8.41ZM12.07 21.8h-.01a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-3.7.97.99-3.61-.24-.37a9.89 9.89 0 0 1-1.52-5.23c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.84-9.91 9.84Zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z" />
+      </svg>
+    </a>
+  </div>
 
-          var ingredients = document.createElement("ul");
-          ingredients.className = "menu-ingredients";
-          var previewCount = 4;
-          item.ingredients.slice(0, previewCount).forEach(function (ingredient) {
+  <dialog id="subscriptionDialog" class="subscription-dialog" aria-labelledby="subscriptionDialogTitle"
+    aria-describedby="subscriptionDialogPrice">
+    <div class="subscription-dialog-header">
+      <div class="subscription-dialog-heading">
+        <p id="subscriptionSelectedTerm" class="subscription-dialog-kicker"></p>
+        <h2 id="subscriptionDialogTitle"><span id="subscriptionSelectedPlan"></span></h2>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="subscription-dialog-close" aria-label="Close subscription options">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            aria-hidden="true">
+            <path d="m6 6 12 12M18 6 6 18" />
+          </svg>
+        </button>
+      </form>
+    </div>
+    <div id="subscriptionDialogPrice" class="subscription-dialog-price" role="group" aria-label="Plan pricing">
+      <span id="subscriptionOriginalPriceItem" class="subscription-dialog-price-item" hidden>
+        <span class="subscription-dialog-price-label">Total:</span>
+        <s id="subscriptionSelectedOriginalPrice"></s>
+      </span>
+      <span class="subscription-dialog-price-item">
+        <strong id="subscriptionSelectedPrice"></strong>
+      </span>
+      <span id="subscriptionSelectedDiscount" class="subscription-dialog-discount" hidden></span>
+    </div>
+    <form id="subscriptionForm" class="subscription-form" aria-labelledby="subscriptionDialogTitle">
+      <div class="subscription-contact-fields">
+        <div class="subscription-form-field">
+          <label for="subscriptionCustomerName">Full name <span aria-hidden="true">*</span></label>
+          <input type="text" id="subscriptionCustomerName" name="name" autocomplete="name" maxlength="100" required
+            autofocus />
+        </div>
+        <div class="subscription-form-field">
+          <label for="subscriptionCustomerPhone">Contact number <span aria-hidden="true">*</span></label>
+          <div class="subscription-phone-input">
+            <span class="subscription-phone-prefix" aria-hidden="true">+91</span>
+            <input type="tel" id="subscriptionCustomerPhone" name="phone" autocomplete="tel-national"
+              inputmode="numeric" pattern="[0-9]{10}" minlength="10" maxlength="10"
+              aria-describedby="subscriptionCustomerPhoneHint"
+              title="Enter exactly 10 digits. The +91 country code is already set." required />
+          </div>
+        </div>
+        <div class="subscription-form-field subscription-address-field">
+          <label for="subscriptionCustomerAddress">Full address <span aria-hidden="true">*</span></label>
+          <textarea id="subscriptionCustomerAddress" name="address" autocomplete="street-address" rows="3"
+            maxlength="300" aria-describedby="subscriptionCustomerAddressHint" required></textarea>
+          <p id="subscriptionCustomerAddressHint" class="subscription-form-hint">Maximum 300 characters. Plain text
+            only.</p>
+        </div>
+        <div class="subscription-form-field subscription-address-field">
+          <label for="subscriptionSpecialInstructions">Add-ons &amp; Special Instructions
+            <span>(optional)</span></label>
+          <textarea id="subscriptionSpecialInstructions" name="specialInstructions" rows="3" maxlength="250"
+            aria-describedby="subscriptionSpecialInstructionsHint"
+            placeholder="Delivery instructions, No onion, gate code etc."></textarea>
+          <p id="subscriptionSpecialInstructionsHint" class="subscription-form-hint">Maximum 250 characters. Plain text
+            only.</p>
+        </div>
+      </div>
+      <fieldset id="subscriptionBowlField" class="subscription-bowl-field" hidden disabled>
+        <legend>Choose your bowl</legend>
+        <p>One bowl for every delivery date. The selected plan price applies.</p>
+        <div class="subscription-bowl-options">
+          <label class="subscription-bowl-choice">
+            <input type="radio" name="subscriptionBowl" value="Oats Bowl" checked />
+            <span>Oats bowl</span>
+          </label>
+          <label class="subscription-bowl-choice">
+            <input type="radio" name="subscriptionBowl" value="Sprouts Bowl" />
+            <span>Sprouts bowl</span>
+          </label>
+          <label class="subscription-bowl-choice">
+            <input type="radio" name="subscriptionBowl" value="Fruit Bowl" />
+            <span>Fruit bowl</span>
+          </label>
+        </div>
+      </fieldset>
+      <div class="subscription-date-field">
+        <label for="subscriptionStartDate">Subscription start date <span aria-hidden="true">*</span></label>
+        <div class="subscription-date-control">
+          <input type="text" id="subscriptionStartDate" name="startDate" inputmode="numeric" autocomplete="off"
+            placeholder="DD-MM-YYYY" pattern="(0[1-9]|[12][0-9]|3[01])-(0[1-9]|1[0-2])-[0-9]{4}" maxlength="10"
+            aria-describedby="subscriptionDateHint"
+            title="Enter a valid date as DD-MM-YYYY, at least two days from today." required />
+          <button id="subscriptionDatePickerButton" class="subscription-date-picker" type="button"
+            aria-label="Choose subscription start date" aria-controls="subscriptionNativeDatePicker">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="16" rx="2" />
+              <path d="M16 3v4M8 3v4M3 10h18" />
+            </svg>
+          </button>
+          <input type="date" id="subscriptionNativeDatePicker" class="subscription-native-date-picker" tabindex="-1"
+            aria-hidden="true" />
+        </div>
+        <p id="subscriptionDateHint" class="subscription-date-hint">
+          Enter the date as DD-MM-YYYY.
+          <span id="subscriptionDateRange" class="subscription-date-range" aria-live="polite">Choose a plan to see its
+            delivery dates.</span>
+        </p>
+      </div>
+      <fieldset id="subscriptionDaypartField" class="subscription-time-fieldset">
+        <legend>Delivery time <span aria-hidden="true">*</span></legend>
+        <div class="subscription-daypart-options">
+          <label class="subscription-time-choice">
+            <input type="radio" name="subscriptionDaypart" value="Morning" required />
+            <span>Morning</span>
+          </label>
+          <label class="subscription-time-choice">
+            <input type="radio" name="subscriptionDaypart" value="Evening" required />
+            <span>Evening</span>
+          </label>
+        </div>
+      </fieldset>
+      <fieldset id="subscriptionTimeSlotField" class="subscription-time-fieldset"
+        aria-describedby="subscriptionTimeSlotHint" hidden disabled>
+        <legend>Choose a time slot <span aria-hidden="true">*</span></legend>
+        <div id="subscriptionTimeSlotOptions" class="subscription-slot-options"></div>
+        <p id="subscriptionTimeSlotHint" class="subscription-time-hint">This slot will apply to all delivery dates in
+          the plan.</p>
+      </fieldset>
+      <div class="subscription-date-help">
+        <p>Need different dates? We can help customize your schedule on WhatsApp.</p>
+        <a id="subscriptionCustomDatesLink" class="subscription-custom-link" href="https://wa.me/918296196499"
+          target="_blank" rel="noopener noreferrer">Contact us on WhatsApp</a>
+      </div>
+    </form>
+    <div class="subscription-dialog-actions">
+      <a id="subscriptionWhatsAppLink" class="btn btn-primary subscription-submit" href="https://wa.me/918296196499"
+        target="_blank" rel="noopener noreferrer">Continue to WhatsApp</a>
+    </div>
+  </dialog>
+
+  <dialog id="menuDetailsDialog" class="menu-dialog" aria-labelledby="menuDialogTitle">
+    <div class="menu-dialog-shell">
+      <form method="dialog" class="menu-dialog-close-form">
+        <button type="submit" class="menu-dialog-close" aria-label="Close bowl details" autofocus>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            aria-hidden="true">
+            <path d="m6 6 12 12M18 6 6 18" />
+          </svg>
+        </button>
+      </form>
+      <figure class="menu-dialog-media">
+        <img id="menuDialogImage" class="menu-dialog-image" src="" alt="" />
+      </figure>
+      <div class="menu-dialog-content">
+        <p class="menu-dialog-kicker">Fresh daily lineup</p>
+        <h1 id="menuDialogTitle"></h1>
+        <div class="menu-dialog-meta">
+          <span class="diet-pill">
+            <span id="menuDialogDietDot" class="diet-dot" aria-hidden="true"></span>
+            <span id="menuDialogDiet"></span>
+          </span>
+          <span id="menuDialogProtein" class="menu-stat"></span>
+          <span id="menuDialogCalories" class="menu-stat"></span>
+        </div>
+        <h2>Ingredients</h2>
+        <ul id="menuDialogIngredients" class="menu-dialog-ingredients"></ul>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      var menuItems = [
+        {
+          title: "Egg Salad Bowl",
+          image: "./images/bowl-egg.jpg",
+          diet: "egg",
+          protein: 25,
+          calories: 380,
+          ingredients: [
+            "2 Boiled Eggs",
+            "Baby Romaine",
+            "Sweet Golden Corn",
+            "Cucumber",
+            "Cherry Tomatoes",
+            "Roasted Peanuts",
+          ],
+        },
+        {
+          title: "Paneer Salad Bowl",
+          image: "./images/bowl-paneer.jpg",
+          diet: "veg",
+          protein: 24,
+          calories: 400,
+          ingredients: [
+            "Grilled Paneer Cubes",
+            "Crisp Lettuce",
+            "Sweet Corn",
+            "Roasted Peanuts",
+            "Tomatoes",
+            "Bell Peppers",
+          ],
+        },
+        {
+          title: "Chicken Salad Bowl",
+          image: "./images/bowl-chicken.jpg",
+          diet: "nonveg",
+          protein: 34,
+          calories: 480,
+          ingredients: [
+            "Grilled Chicken Breast",
+            "Spiced Chickpeas",
+            "Cabbage",
+            "Crisp Lettuce",
+            "Sweet Corn",
+            "Tomatoes",
+            "Cucumber",
+          ],
+        },
+        {
+          title: "Veg Salad Bowl",
+          image: "./images/bowl-veggies.jpg",
+          diet: "veg",
+          protein: 13,
+          calories: 290,
+          ingredients: [
+            "Baby Greens",
+            "Broccoli Florets",
+            "Bell Peppers",
+            "Sweet Corn",
+            "Cucumber",
+            "Carrots & Pumpkin Seeds",
+          ],
+        },
+        {
+          title: "Sprouts Bowl",
+          image: "./images/bowl-sprouts.jpg",
+          diet: "veg",
+          protein: 18,
+          calories: 320,
+          ingredients: [
+            "Green Moong Sprouts",
+            "Kala Chana Sprouts",
+            "Pomegranate",
+            "Cucumber",
+            "Tomatoes",
+            "Fresh Coriander",
+          ],
+        },
+        {
+          title: "Fruit Bowl",
+          image: "./images/bowl-fruits.jpg",
+          diet: "veg",
+          protein: 4,
+          calories: 192,
+          ingredients: [
+            "Watermelon",
+            "Pineapple",
+            "Apple",
+            "Kiwi",
+            "Mango (Seasonal)",
+            "Strawberries",
+            "Blueberries",
+          ],
+        },
+        {
+          title: "Oats Bowl",
+          image: "./images/bowl-oats.jpg",
+          diet: "veg",
+          protein: 12,
+          calories: 290,
+          ingredients: [
+            "Creamy Overnight Oats",
+            "Chia Seeds",
+            "Fresh Banana",
+            "Strawberries",
+            "Blueberries",
+            "Pomegranate",
+            "Honey",
+          ],
+        },
+      ];
+      var menuGrid = document.getElementById("menuGrid");
+      var menuDetailsDialog = document.getElementById("menuDetailsDialog");
+      var menuDialogImage = document.getElementById("menuDialogImage");
+      var menuDialogTitle = document.getElementById("menuDialogTitle");
+      var menuDialogDietDot = document.getElementById("menuDialogDietDot");
+      var menuDialogDiet = document.getElementById("menuDialogDiet");
+      var menuDialogProtein = document.getElementById("menuDialogProtein");
+      var menuDialogCalories = document.getElementById("menuDialogCalories");
+      var menuDialogIngredients = document.getElementById("menuDialogIngredients");
+      var dietLabels = {
+        egg: "Egg",
+        veg: "Vegetarian",
+        nonveg: "Non-vegetarian",
+      };
+      var dietCardLabels = {
+        egg: "Egg",
+        veg: "Veg",
+        nonveg: "Non-veg",
+      };
+
+      menuItems.forEach(function (item) {
+        var card = document.createElement("article");
+        card.className = "menu-card";
+
+        var imageWrap = document.createElement("div");
+        imageWrap.className = "menu-img-wrap";
+        var image = document.createElement("img");
+        image.src = item.image;
+        image.alt = item.title;
+        image.loading = "lazy";
+        imageWrap.appendChild(image);
+        card.appendChild(imageWrap);
+
+        var body = document.createElement("div");
+        body.className = "menu-body";
+
+        var meta = document.createElement("div");
+        meta.className = "menu-meta";
+        var diet = document.createElement("span");
+        diet.className = "diet-pill";
+        var dietDot = document.createElement("span");
+        dietDot.className = "diet-dot " + item.diet;
+        dietDot.setAttribute("aria-hidden", "true");
+        diet.appendChild(dietDot);
+        diet.appendChild(document.createTextNode(dietCardLabels[item.diet]));
+
+        var protein = document.createElement("span");
+        protein.className = "menu-stat";
+        protein.textContent = item.protein + "g protein";
+        var calories = document.createElement("span");
+        calories.className = "menu-stat";
+        calories.textContent = item.calories + " kcal";
+        meta.appendChild(diet);
+        meta.appendChild(protein);
+        meta.appendChild(calories);
+        body.appendChild(meta);
+
+        var title = document.createElement("h3");
+        title.className = "menu-title";
+        title.textContent = item.title;
+        body.appendChild(title);
+
+        var ingredientsTitle = document.createElement("h4");
+        ingredientsTitle.className = "menu-ingredients-title";
+        body.appendChild(ingredientsTitle);
+
+        var ingredients = document.createElement("ul");
+        ingredients.className = "menu-ingredients";
+        var previewCount = 4;
+        item.ingredients.slice(0, previewCount).forEach(function (ingredient) {
+          var ingredientItem = document.createElement("li");
+          ingredientItem.textContent = ingredient;
+          ingredients.appendChild(ingredientItem);
+        });
+        if (item.ingredients.length > previewCount) {
+          var moreIngredients = document.createElement("li");
+          moreIngredients.className = "menu-ingredient-more";
+          moreIngredients.textContent = "+" + (item.ingredients.length - previewCount);
+          ingredients.appendChild(moreIngredients);
+        }
+        body.appendChild(ingredients);
+
+        var detailsButton = document.createElement("button");
+        detailsButton.type = "button";
+        detailsButton.className = "menu-details-trigger";
+        detailsButton.setAttribute("aria-label", "View full details for " + item.title);
+        detailsButton.setAttribute("aria-haspopup", "dialog");
+        detailsButton.setAttribute("aria-controls", "menuDetailsDialog");
+        detailsButton.addEventListener("click", function () {
+          menuDialogImage.src = item.image;
+          menuDialogImage.alt = item.title;
+          menuDialogTitle.textContent = item.title;
+          menuDialogDietDot.className = "diet-dot " + item.diet;
+          menuDialogDiet.textContent = dietLabels[item.diet];
+          menuDialogProtein.textContent = item.protein + "g protein";
+          menuDialogCalories.textContent = item.calories + " kcal";
+          while (menuDialogIngredients.firstChild) {
+            menuDialogIngredients.removeChild(menuDialogIngredients.firstChild);
+          }
+          item.ingredients.forEach(function (ingredient) {
             var ingredientItem = document.createElement("li");
             ingredientItem.textContent = ingredient;
-            ingredients.appendChild(ingredientItem);
+            menuDialogIngredients.appendChild(ingredientItem);
           });
-          if (item.ingredients.length > previewCount) {
-            var moreIngredients = document.createElement("li");
-            moreIngredients.className = "menu-ingredient-more";
-            moreIngredients.textContent = "+" + (item.ingredients.length - previewCount);
-            ingredients.appendChild(moreIngredients);
-          }
-          body.appendChild(ingredients);
-
-          var detailsButton = document.createElement("button");
-          detailsButton.type = "button";
-          detailsButton.className = "menu-details-trigger";
-          detailsButton.setAttribute("aria-label", "View full details for " + item.title);
-          detailsButton.setAttribute("aria-haspopup", "dialog");
-          detailsButton.setAttribute("aria-controls", "menuDetailsDialog");
-          detailsButton.addEventListener("click", function () {
-            menuDialogImage.src = item.image;
-            menuDialogImage.alt = item.title;
-            menuDialogTitle.textContent = item.title;
-            menuDialogDietDot.className = "diet-dot " + item.diet;
-            menuDialogDiet.textContent = dietLabels[item.diet];
-            menuDialogProtein.textContent = item.protein + "g protein";
-            menuDialogCalories.textContent = item.calories + " kcal";
-            while (menuDialogIngredients.firstChild) {
-              menuDialogIngredients.removeChild(menuDialogIngredients.firstChild);
-            }
-            item.ingredients.forEach(function (ingredient) {
-              var ingredientItem = document.createElement("li");
-              ingredientItem.textContent = ingredient;
-              menuDialogIngredients.appendChild(ingredientItem);
-            });
-            menuDetailsDialog.showModal();
-          });
-          body.appendChild(detailsButton);
-          card.appendChild(body);
-          menuGrid.appendChild(card);
+          menuDetailsDialog.showModal();
         });
-      })();
-    </script>
-    <script>
-      (function () {
-        var subscriptionPlans = [
-          {
-            id: "oats-sprouts-fruit",
-            eyebrow: "Oats, Sprouts & Fruit",
-            title: "Oats, Sprouts & Fruit Bowl",
-            description: "Power-packed breakfast & morning fuel",
-            images: [
-              { src: "./images/bowl-oats.jpg", alt: "Oats Bowl" },
-              { src: "./images/bowl-sprouts.jpg", alt: "Sprouts Bowl" },
-              { src: "./images/bowl-fruits.jpg", alt: "Fruit Bowl" },
-            ],
-            bowlOptions: true,
-            discountPercent: 10,
-            weeklyDiscountedPrice: 469,
-            monthlySubscriptionDiscountPercent: 5.33,
-            perBowl: "~₹74 per bowl",
-          },
-          {
-            id: "veg-egg",
-            eyebrow: "Veg & Egg Bowl",
-            title: "Veg Salad Bowl · Egg Salad Bowl",
-            description: "Nutritious, high-protein veg & egg bowls",
-            images: [
-              { src: "./images/bowl-egg.jpg", alt: "Egg Salad Bowl" },
-              { src: "./images/bowl-veggies.jpg", alt: "Veg Salad Bowl" },
-            ],
-            discountPercent: 15,
-            weeklyDiscountedPrice: 719,
-            monthlySubscriptionDiscountPercent: 8.94,
-            perBowl: "~₹109 per bowl",
-          },
-          {
-            id: "paneer-chicken",
-            eyebrow: "Paneer & Chicken Bowl",
-            eyebrowTone: "warm",
-            title: "Paneer Salad Bowl · Chicken Salad Bowl",
-            description: "High-protein paneer & lean chicken bowls with fresh greens",
-            images: [
-              { src: "./images/bowl-chicken.jpg", alt: "Chicken Salad Bowl" },
-              { src: "./images/bowl-paneer.jpg", alt: "Paneer Salad Bowl" },
-            ],
-            discountPercent: 20,
-            weeklyDiscountedPrice: 1099,
-            monthlySubscriptionDiscountPercent: 5.01,
-            perBowl: "~₹174 per bowl",
-          },
-        ];
-        var subscriptionTerms = [
-          { duration: 6, period: "Weekly", label: "6 DAYS (WEEKLY)", priceMultiplier: 1 },
-          { duration: 24, period: "Monthly", label: "24 DAYS (MONTHLY)", priceMultiplier: 4 },
-        ];
-        var subscriptionPlansGrid = document.getElementById("subscriptionPlansGrid");
-        var subscriptionDialog = document.getElementById("subscriptionDialog");
-        var subscriptionForm = document.getElementById("subscriptionForm");
-        var subscriptionStartDate = document.getElementById("subscriptionStartDate");
-        var subscriptionWhatsAppLink = document.getElementById("subscriptionWhatsAppLink");
-        var subscriptionCustomDatesLink = document.getElementById("subscriptionCustomDatesLink");
-        var subscriptionSelectedPlan = document.getElementById("subscriptionSelectedPlan");
-        var subscriptionSelectedTerm = document.getElementById("subscriptionSelectedTerm");
-        var subscriptionOriginalPriceItem = document.getElementById("subscriptionOriginalPriceItem");
-        var subscriptionSelectedOriginalPrice = document.getElementById("subscriptionSelectedOriginalPrice");
-        var subscriptionSelectedPrice = document.getElementById("subscriptionSelectedPrice");
-        var subscriptionSelectedDiscount = document.getElementById("subscriptionSelectedDiscount");
-        var subscriptionCustomerName = document.getElementById("subscriptionCustomerName");
-        var subscriptionCustomerPhone = document.getElementById("subscriptionCustomerPhone");
-        var subscriptionCustomerAddress = document.getElementById("subscriptionCustomerAddress");
-        var subscriptionSpecialInstructions = document.getElementById("subscriptionSpecialInstructions");
-        var subscriptionBowlField = document.getElementById("subscriptionBowlField");
-        var subscriptionDateRange = document.getElementById("subscriptionDateRange");
-        var subscriptionDaypartField = document.getElementById("subscriptionDaypartField");
-        var subscriptionTimeSlotField = document.getElementById("subscriptionTimeSlotField");
-        var subscriptionTimeSlotOptions = document.getElementById("subscriptionTimeSlotOptions");
-        var subscriptionNativeDatePicker = document.getElementById("subscriptionNativeDatePicker");
-        var subscriptionDatePickerButton = document.getElementById("subscriptionDatePickerButton");
-        var selectedPlan = null;
-        var selectedBowl = "Oats Bowl";
-        var subscriptionDeliveryTimeSlots = {
-          Morning: [
-            "7:00 AM – 8:00 AM",
-            "8:00 AM – 9:00 AM",
-            "9:00 AM – 10:00 AM",
-            "10:00 AM – 11:00 AM",
+        body.appendChild(detailsButton);
+        card.appendChild(body);
+        menuGrid.appendChild(card);
+      });
+    })();
+  </script>
+  <script>
+    (function () {
+      var subscriptionPlans = [
+        {
+          id: "oats-sprouts-fruit",
+          eyebrow: "Oats, Sprouts & Fruit",
+          title: "Oats, Sprouts & Fruit Bowl",
+          description: "Power-packed breakfast & morning fuel",
+          images: [
+            { src: "./images/bowl-oats.jpg", alt: "Oats Bowl" },
+            { src: "./images/bowl-sprouts.jpg", alt: "Sprouts Bowl" },
+            { src: "./images/bowl-fruits.jpg", alt: "Fruit Bowl" },
           ],
-          Evening: [
-            "5:00 PM – 6:00 PM",
-            "6:00 PM – 7:00 PM",
-            "7:00 PM – 8:00 PM",
-            "8:00 PM – 9:00 PM",
+          bowlOptions: true,
+          discountPercent: 10,
+          weeklyDiscountedPrice: 469,
+          monthlySubscriptionDiscountPercent: 5.33,
+          perBowl: "~₹74 per bowl",
+        },
+        {
+          id: "veg-egg",
+          eyebrow: "Veg & Egg Bowl",
+          title: "Veg Salad Bowl · Egg Salad Bowl",
+          description: "Nutritious, high-protein veg & egg bowls",
+          images: [
+            { src: "./images/bowl-egg.jpg", alt: "Egg Salad Bowl" },
+            { src: "./images/bowl-veggies.jpg", alt: "Veg Salad Bowl" },
           ],
-        };
-        var dateInputFormatter = new Intl.DateTimeFormat("en-CA", {
-          calendar: "iso8601",
-          numberingSystem: "latn",
-          timeZone: "Asia/Kolkata",
-          year: "numeric",
-          month: "2-digit",
-          day: "2-digit",
-        });
-        var subscriptionPriceFormatter = new Intl.NumberFormat("en-IN", {
-          maximumFractionDigits: 0,
-        });
+          discountPercent: 15,
+          weeklyDiscountedPrice: 719,
+          monthlySubscriptionDiscountPercent: 8.94,
+          perBowl: "~₹109 per bowl",
+        },
+        {
+          id: "paneer-chicken",
+          eyebrow: "Paneer & Chicken Bowl",
+          eyebrowTone: "warm",
+          title: "Paneer Salad Bowl · Chicken Salad Bowl",
+          description: "High-protein paneer & lean chicken bowls with fresh greens",
+          images: [
+            { src: "./images/bowl-chicken.jpg", alt: "Chicken Salad Bowl" },
+            { src: "./images/bowl-paneer.jpg", alt: "Paneer Salad Bowl" },
+          ],
+          discountPercent: 20,
+          weeklyDiscountedPrice: 1099,
+          monthlySubscriptionDiscountPercent: 5.01,
+          perBowl: "~₹174 per bowl",
+        },
+      ];
+      var subscriptionTerms = [
+        { duration: 6, period: "Weekly", label: "6 DAYS (WEEKLY)", priceMultiplier: 1 },
+        { duration: 24, period: "Monthly", label: "24 DAYS (MONTHLY)", priceMultiplier: 4 },
+      ];
+      var subscriptionPlansGrid = document.getElementById("subscriptionPlansGrid");
+      var subscriptionDialog = document.getElementById("subscriptionDialog");
+      var subscriptionForm = document.getElementById("subscriptionForm");
+      var subscriptionStartDate = document.getElementById("subscriptionStartDate");
+      var subscriptionWhatsAppLink = document.getElementById("subscriptionWhatsAppLink");
+      var subscriptionCustomDatesLink = document.getElementById("subscriptionCustomDatesLink");
+      var subscriptionSelectedPlan = document.getElementById("subscriptionSelectedPlan");
+      var subscriptionSelectedTerm = document.getElementById("subscriptionSelectedTerm");
+      var subscriptionOriginalPriceItem = document.getElementById("subscriptionOriginalPriceItem");
+      var subscriptionSelectedOriginalPrice = document.getElementById("subscriptionSelectedOriginalPrice");
+      var subscriptionSelectedPrice = document.getElementById("subscriptionSelectedPrice");
+      var subscriptionSelectedDiscount = document.getElementById("subscriptionSelectedDiscount");
+      var subscriptionCustomerName = document.getElementById("subscriptionCustomerName");
+      var subscriptionCustomerPhone = document.getElementById("subscriptionCustomerPhone");
+      var subscriptionCustomerAddress = document.getElementById("subscriptionCustomerAddress");
+      var subscriptionSpecialInstructions = document.getElementById("subscriptionSpecialInstructions");
+      var subscriptionBowlField = document.getElementById("subscriptionBowlField");
+      var subscriptionDateRange = document.getElementById("subscriptionDateRange");
+      var subscriptionDaypartField = document.getElementById("subscriptionDaypartField");
+      var subscriptionTimeSlotField = document.getElementById("subscriptionTimeSlotField");
+      var subscriptionTimeSlotOptions = document.getElementById("subscriptionTimeSlotOptions");
+      var subscriptionNativeDatePicker = document.getElementById("subscriptionNativeDatePicker");
+      var subscriptionDatePickerButton = document.getElementById("subscriptionDatePickerButton");
+      var selectedPlan = null;
+      var selectedBowl = "Oats Bowl";
+      var subscriptionDeliveryTimeSlots = {
+        Morning: [
+          "7:00 AM – 8:00 AM",
+          "8:00 AM – 9:00 AM",
+          "9:00 AM – 10:00 AM",
+          "10:00 AM – 11:00 AM",
+        ],
+        Evening: [
+          "5:00 PM – 6:00 PM",
+          "6:00 PM – 7:00 PM",
+          "7:00 PM – 8:00 PM",
+          "8:00 PM – 9:00 PM",
+        ],
+      };
+      var dateInputFormatter = new Intl.DateTimeFormat("en-CA", {
+        calendar: "iso8601",
+        numberingSystem: "latn",
+        timeZone: "Asia/Kolkata",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+      });
+      var subscriptionPriceFormatter = new Intl.NumberFormat("en-IN", {
+        maximumFractionDigits: 0,
+      });
 
-        function formatSubscriptionPrice(price) {
-          return "₹" + subscriptionPriceFormatter.format(price);
+      function formatSubscriptionPrice(price) {
+        return "₹" + subscriptionPriceFormatter.format(price);
+      }
+
+      function getSubscriptionPrice(plan, term) {
+        var discountedPrice = term.priceMultiplier === 1
+          ? plan.weeklyDiscountedPrice
+          : Math.round(
+            plan.weeklyDiscountedPrice *
+            term.priceMultiplier *
+            (1 - plan.monthlySubscriptionDiscountPercent / 100)
+          );
+        var originalPrice = plan.discountPercent > 0
+          ? Math.round(discountedPrice / (1 - plan.discountPercent / 100))
+          : discountedPrice;
+        return { originalPrice: originalPrice, discountedPrice: discountedPrice };
+      }
+
+      function createPriceButton(plan, term) {
+        var prices = getSubscriptionPrice(plan, term);
+        var button = document.createElement("button");
+        button.type = "button";
+        button.className = "price-pill" + (term.period === "Monthly" ? " monthly" : "");
+        button.dataset.planId = plan.id;
+        button.dataset.duration = String(term.duration);
+        button.dataset.period = term.period;
+        button.dataset.price = formatSubscriptionPrice(prices.discountedPrice);
+        button.dataset.originalPrice = formatSubscriptionPrice(prices.originalPrice);
+        button.dataset.discountPercent = String(plan.discountPercent);
+
+        var termLabel = document.createElement("span");
+        termLabel.className = "price-term";
+        termLabel.textContent = term.label;
+        button.appendChild(termLabel);
+
+        var priceValues = document.createElement("span");
+        priceValues.className = "price-pill-values";
+        if (plan.discountPercent > 0) {
+          var originalPrice = document.createElement("s");
+          originalPrice.className = "price-original";
+          originalPrice.textContent = formatSubscriptionPrice(prices.originalPrice);
+          priceValues.appendChild(originalPrice);
         }
+        var discountedPrice = document.createElement("strong");
+        discountedPrice.className = "price-current";
+        discountedPrice.textContent = formatSubscriptionPrice(prices.discountedPrice);
+        priceValues.appendChild(discountedPrice);
+        button.appendChild(priceValues);
 
-        function getSubscriptionPrice(plan, term) {
-          var discountedPrice = term.priceMultiplier === 1
-            ? plan.weeklyDiscountedPrice
-            : Math.round(
-              plan.weeklyDiscountedPrice *
-              term.priceMultiplier *
-              (1 - plan.monthlySubscriptionDiscountPercent / 100)
-            );
-          var originalPrice = plan.discountPercent > 0
-            ? Math.round(discountedPrice / (1 - plan.discountPercent / 100))
-            : discountedPrice;
-          return { originalPrice: originalPrice, discountedPrice: discountedPrice };
-        }
+        var accessiblePrice = plan.discountPercent > 0
+          ? "Original price " + formatSubscriptionPrice(prices.originalPrice) +
+          ", discounted price " + formatSubscriptionPrice(prices.discountedPrice) +
+          ". Save " + plan.discountPercent + "%."
+          : "Price " + formatSubscriptionPrice(prices.discountedPrice) + ".";
+        button.setAttribute(
+          "aria-label",
+          "Choose " + term.duration + "-day " + term.period.toLowerCase() + " " +
+          plan.title + " plan. " + accessiblePrice
+        );
+        return button;
+      }
 
-        function createPriceButton(plan, term) {
-          var prices = getSubscriptionPrice(plan, term);
-          var button = document.createElement("button");
-          button.type = "button";
-          button.className = "price-pill" + (term.period === "Monthly" ? " monthly" : "");
-          button.dataset.planId = plan.id;
-          button.dataset.duration = String(term.duration);
-          button.dataset.period = term.period;
-          button.dataset.price = formatSubscriptionPrice(prices.discountedPrice);
-          button.dataset.originalPrice = formatSubscriptionPrice(prices.originalPrice);
-          button.dataset.discountPercent = String(plan.discountPercent);
+      function renderSubscriptionPlans() {
+        var fragment = document.createDocumentFragment();
+        subscriptionPlans.forEach(function (plan) {
+          var card = document.createElement("article");
+          card.className = "plan-card";
+          card.dataset.planId = plan.id;
+          if (plan.bowlOptions) card.setAttribute("data-bowl-options", "");
 
-          var termLabel = document.createElement("span");
-          termLabel.className = "price-term";
-          termLabel.textContent = term.label;
-          button.appendChild(termLabel);
-
-          var priceValues = document.createElement("span");
-          priceValues.className = "price-pill-values";
+          var heading = document.createElement("div");
+          heading.className = "plan-heading";
+          var eyebrow = document.createElement("span");
+          eyebrow.className = "plan-eyebrow" + (plan.eyebrowTone ? " " + plan.eyebrowTone : "");
+          eyebrow.textContent = plan.eyebrow;
+          heading.appendChild(eyebrow);
           if (plan.discountPercent > 0) {
-            var originalPrice = document.createElement("s");
-            originalPrice.className = "price-original";
-            originalPrice.textContent = formatSubscriptionPrice(prices.originalPrice);
-            priceValues.appendChild(originalPrice);
+            var discountBadge = document.createElement("span");
+            discountBadge.className = "plan-discount-badge";
+            discountBadge.textContent = "Save " + plan.discountPercent + "%";
+            heading.appendChild(discountBadge);
           }
-          var discountedPrice = document.createElement("strong");
-          discountedPrice.className = "price-current";
-          discountedPrice.textContent = formatSubscriptionPrice(prices.discountedPrice);
-          priceValues.appendChild(discountedPrice);
-          button.appendChild(priceValues);
+          card.appendChild(heading);
 
-          var accessiblePrice = plan.discountPercent > 0
-            ? "Original price " + formatSubscriptionPrice(prices.originalPrice) +
-              ", discounted price " + formatSubscriptionPrice(prices.discountedPrice) +
-              ". Save " + plan.discountPercent + "%."
-            : "Price " + formatSubscriptionPrice(prices.discountedPrice) + ".";
-          button.setAttribute(
-            "aria-label",
-            "Choose " + term.duration + "-day " + term.period.toLowerCase() + " " +
-              plan.title + " plan. " + accessiblePrice
-          );
-          return button;
-        }
-
-        function renderSubscriptionPlans() {
-          var fragment = document.createDocumentFragment();
-          subscriptionPlans.forEach(function (plan) {
-            var card = document.createElement("article");
-            card.className = "plan-card";
-            card.dataset.planId = plan.id;
-            if (plan.bowlOptions) card.setAttribute("data-bowl-options", "");
-
-            var heading = document.createElement("div");
-            heading.className = "plan-heading";
-            var eyebrow = document.createElement("span");
-            eyebrow.className = "plan-eyebrow" + (plan.eyebrowTone ? " " + plan.eyebrowTone : "");
-            eyebrow.textContent = plan.eyebrow;
-            heading.appendChild(eyebrow);
-            if (plan.discountPercent > 0) {
-              var discountBadge = document.createElement("span");
-              discountBadge.className = "plan-discount-badge";
-              discountBadge.textContent = "Save " + plan.discountPercent + "%";
-              heading.appendChild(discountBadge);
-            }
-            card.appendChild(heading);
-
-            var photos = document.createElement("div");
-            photos.className = "plan-photos";
-            plan.images.forEach(function (image) {
-              var img = document.createElement("img");
-              img.src = image.src;
-              img.alt = image.alt;
-              img.loading = "lazy";
-              photos.appendChild(img);
-            });
-            card.appendChild(photos);
-
-            var title = document.createElement("h3");
-            title.textContent = plan.title;
-            card.appendChild(title);
-
-            var description = document.createElement("p");
-            description.className = "plan-desc";
-            description.textContent = plan.description;
-            card.appendChild(description);
-
-            var prices = document.createElement("div");
-            prices.className = "plan-prices";
-            subscriptionTerms.forEach(function (term) {
-              prices.appendChild(createPriceButton(plan, term));
-            });
-            var perBowl = document.createElement("div");
-            perBowl.className = "per-bowl";
-            perBowl.textContent = plan.perBowl;
-            prices.appendChild(perBowl);
-            card.appendChild(prices);
-            fragment.appendChild(card);
+          var photos = document.createElement("div");
+          photos.className = "plan-photos";
+          plan.images.forEach(function (image) {
+            var img = document.createElement("img");
+            img.src = image.src;
+            img.alt = image.alt;
+            img.loading = "lazy";
+            photos.appendChild(img);
           });
-          subscriptionPlansGrid.appendChild(fragment);
-        }
+          card.appendChild(photos);
 
-        function toDateInputValue(date) {
-          return [
-            date.getUTCFullYear(),
-            String(date.getUTCMonth() + 1).padStart(2, "0"),
-            String(date.getUTCDate()).padStart(2, "0"),
-          ].join("-");
-        }
+          var title = document.createElement("h3");
+          title.textContent = plan.title;
+          card.appendChild(title);
 
-        function parseDateInput(value) {
-          var parts = value.split("-").map(Number);
-          return new Date(Date.UTC(parts[0], parts[1] - 1, parts[2], 12));
-        }
+          var description = document.createElement("p");
+          description.className = "plan-desc";
+          description.textContent = plan.description;
+          card.appendChild(description);
 
-        function formatSubscriptionDate(date) {
-          return [
-            String(date.getUTCDate()).padStart(2, "0"),
-            String(date.getUTCMonth() + 1).padStart(2, "0"),
-            String(date.getUTCFullYear()).padStart(4, "0"),
-          ].join("-");
-        }
-
-        function parseSubscriptionDate(value) {
-          var match = /^(0[1-9]|[12][0-9]|3[01])-(0[1-9]|1[0-2])-([0-9]{4})$/.exec(value);
-          if (!match) return null;
-
-          var day = Number(match[1]);
-          var month = Number(match[2]);
-          var year = Number(match[3]);
-          var date = new Date(Date.UTC(year, month - 1, day, 12));
-          if (
-            date.getUTCFullYear() !== year ||
-            date.getUTCMonth() !== month - 1 ||
-            date.getUTCDate() !== day
-          ) {
-            return null;
-          }
-
-          return { value: toDateInputValue(date), date: date };
-        }
-
-        function getSelectedDateRange() {
-          if (!selectedPlan || !subscriptionStartDate.value) return null;
-
-          var parsedStartDate = parseSubscriptionDate(subscriptionStartDate.value);
-          if (!parsedStartDate) return null;
-
-          var startDate = parsedStartDate.date;
-          var endDate = new Date(startDate);
-          endDate.setUTCDate(endDate.getUTCDate() + selectedPlan.duration - 1);
-          return { startDate: startDate, endDate: endDate };
-        }
-
-        function updateSelectedDates() {
-          var dateRange = getSelectedDateRange();
-          if (!dateRange) {
-            subscriptionDateRange.textContent = selectedPlan
-              ? "Enter a valid subscription start date to see your delivery dates."
-              : "Choose a plan to see its delivery dates.";
-            return;
-          }
-          subscriptionDateRange.textContent =
-            "Delivery dates: " + formatSubscriptionDate(dateRange.startDate) +
-            " to " + formatSubscriptionDate(dateRange.endDate);
-          updateWhatsAppLink();
-        }
-
-        function renderSubscriptionTimeSlots(daypart) {
-          while (subscriptionTimeSlotOptions.firstChild) {
-            subscriptionTimeSlotOptions.removeChild(subscriptionTimeSlotOptions.firstChild);
-          }
-
-          var timeSlots = subscriptionDeliveryTimeSlots[daypart];
-          subscriptionTimeSlotField.hidden = !timeSlots;
-          subscriptionTimeSlotField.disabled = !timeSlots;
-          if (!timeSlots) return;
-
-          timeSlots.forEach(function (timeSlot) {
-            var choice = document.createElement("label");
-            choice.className = "subscription-time-choice";
-            var input = document.createElement("input");
-            input.type = "radio";
-            input.name = "subscriptionTimeSlot";
-            input.value = timeSlot;
-            input.required = true;
-            var label = document.createElement("span");
-            label.textContent = timeSlot;
-            choice.appendChild(input);
-            choice.appendChild(label);
-            subscriptionTimeSlotOptions.appendChild(choice);
+          var prices = document.createElement("div");
+          prices.className = "plan-prices";
+          subscriptionTerms.forEach(function (term) {
+            prices.appendChild(createPriceButton(plan, term));
           });
+          var perBowl = document.createElement("div");
+          perBowl.className = "per-bowl";
+          perBowl.textContent = plan.perBowl;
+          prices.appendChild(perBowl);
+          card.appendChild(prices);
+          fragment.appendChild(card);
+        });
+        subscriptionPlansGrid.appendChild(fragment);
+      }
+
+      function toDateInputValue(date) {
+        return [
+          date.getUTCFullYear(),
+          String(date.getUTCMonth() + 1).padStart(2, "0"),
+          String(date.getUTCDate()).padStart(2, "0"),
+        ].join("-");
+      }
+
+      function parseDateInput(value) {
+        var parts = value.split("-").map(Number);
+        return new Date(Date.UTC(parts[0], parts[1] - 1, parts[2], 12));
+      }
+
+      function formatSubscriptionDate(date) {
+        return [
+          String(date.getUTCDate()).padStart(2, "0"),
+          String(date.getUTCMonth() + 1).padStart(2, "0"),
+          String(date.getUTCFullYear()).padStart(4, "0"),
+        ].join("-");
+      }
+
+      function parseSubscriptionDate(value) {
+        var match = /^(0[1-9]|[12][0-9]|3[01])-(0[1-9]|1[0-2])-([0-9]{4})$/.exec(value);
+        if (!match) return null;
+
+        var day = Number(match[1]);
+        var month = Number(match[2]);
+        var year = Number(match[3]);
+        var date = new Date(Date.UTC(year, month - 1, day, 12));
+        if (
+          date.getUTCFullYear() !== year ||
+          date.getUTCMonth() !== month - 1 ||
+          date.getUTCDate() !== day
+        ) {
+          return null;
         }
 
-        function validateSubscriptionStartDate() {
-          var parsedDate = parseSubscriptionDate(subscriptionStartDate.value);
-          var message = "";
-          if (subscriptionStartDate.value && !parsedDate) {
-            message = "Enter a valid date as DD-MM-YYYY.";
-          } else if (parsedDate && parsedDate.value < subscriptionNativeDatePicker.min) {
-            message = "Choose a start date at least two days from today.";
-          }
+        return { value: toDateInputValue(date), date: date };
+      }
 
-          subscriptionStartDate.setCustomValidity(message);
-          if (message) {
-            subscriptionStartDate.setAttribute("aria-invalid", "true");
-          } else {
-            subscriptionStartDate.removeAttribute("aria-invalid");
-          }
-          return !message;
+      function getSelectedDateRange() {
+        if (!selectedPlan || !subscriptionStartDate.value) return null;
+
+        var parsedStartDate = parseSubscriptionDate(subscriptionStartDate.value);
+        if (!parsedStartDate) return null;
+
+        var startDate = parsedStartDate.date;
+        var endDate = new Date(startDate);
+        endDate.setUTCDate(endDate.getUTCDate() + selectedPlan.duration - 1);
+        return { startDate: startDate, endDate: endDate };
+      }
+
+      function updateSelectedDates() {
+        var dateRange = getSelectedDateRange();
+        if (!dateRange) {
+          subscriptionDateRange.textContent = selectedPlan
+            ? "Enter a valid subscription start date to see your delivery dates."
+            : "Choose a plan to see its delivery dates.";
+          return;
+        }
+        subscriptionDateRange.textContent =
+          "Delivery dates: " + formatSubscriptionDate(dateRange.startDate) +
+          " to " + formatSubscriptionDate(dateRange.endDate);
+        updateWhatsAppLink();
+      }
+
+      function renderSubscriptionTimeSlots(daypart) {
+        while (subscriptionTimeSlotOptions.firstChild) {
+          subscriptionTimeSlotOptions.removeChild(subscriptionTimeSlotOptions.firstChild);
         }
 
-        function sanitizeCustomerText(value) {
-          return value
-            .replace(/[<>]/g, "")
-            .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, "")
-            .replace(/\t/g, " ")
-            .replace(/\r\n?/g, " ")
-            .replace(/\s+/g, " ")
-            .trim();
+        var timeSlots = subscriptionDeliveryTimeSlots[daypart];
+        subscriptionTimeSlotField.hidden = !timeSlots;
+        subscriptionTimeSlotField.disabled = !timeSlots;
+        if (!timeSlots) return;
+
+        timeSlots.forEach(function (timeSlot) {
+          var choice = document.createElement("label");
+          choice.className = "subscription-time-choice";
+          var input = document.createElement("input");
+          input.type = "radio";
+          input.name = "subscriptionTimeSlot";
+          input.value = timeSlot;
+          input.required = true;
+          var label = document.createElement("span");
+          label.textContent = timeSlot;
+          choice.appendChild(input);
+          choice.appendChild(label);
+          subscriptionTimeSlotOptions.appendChild(choice);
+        });
+      }
+
+      function validateSubscriptionStartDate() {
+        var parsedDate = parseSubscriptionDate(subscriptionStartDate.value);
+        var message = "";
+        if (subscriptionStartDate.value && !parsedDate) {
+          message = "Enter a valid date as DD-MM-YYYY.";
+        } else if (parsedDate && parsedDate.value < subscriptionNativeDatePicker.min) {
+          message = "Choose a start date at least two days from today.";
         }
 
-        function validatePlainTextField(field, label) {
-          var message = "";
-          if (field.value.length > field.maxLength) {
-            message = label + " must be no more than " + field.maxLength + " characters.";
-          } else if (/[<>]/.test(field.value)) {
-            message = label + " must be plain text; HTML tags and code are not allowed.";
-          } else if (/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/.test(field.value)) {
-            message = label + " cannot contain control characters.";
-          }
-
-          field.setCustomValidity(message);
-          if (message) {
-            field.setAttribute("aria-invalid", "true");
-          } else {
-            field.removeAttribute("aria-invalid");
-          }
-          return !message;
-        }
-
-        function updateWhatsAppLink() {
-          var dateRange = getSelectedDateRange();
-          if (!dateRange) return;
-
-          var startDate = dateRange.startDate;
-          var endDate = dateRange.endDate;
-          var address = sanitizeCustomerText(subscriptionCustomerAddress.value);
-          var specialInstructions = sanitizeCustomerText(subscriptionSpecialInstructions.value);
-          var selectedDaypart = subscriptionForm.querySelector('input[name="subscriptionDaypart"]:checked');
-          var selectedTimeSlot = subscriptionForm.querySelector('input[name="subscriptionTimeSlot"]:checked');
-
-          var chosenBowl = subscriptionBowlField.disabled ? "" : selectedBowl;
-          var message = [
-            "Hi HOB! I would like to start a subscription.\n",
-            "Name: " + subscriptionCustomerName.value.trim(),
-            "Phone: +91 " + subscriptionCustomerPhone.value.trim(),
-            "Address: " + address,
-            specialInstructions ? "Add-ons & Special Instructions: " + specialInstructions : "",
-
-            "\nPlan details:",
-            "Plan: " + selectedPlan.name,
-            chosenBowl ? "Bowl: " + chosenBowl : "",
-            "Duration: " + selectedPlan.duration + " days (" + selectedPlan.period + ")",
-            "Delivery dates: from " + formatSubscriptionDate(startDate) +
-              " to " + formatSubscriptionDate(endDate),
-            selectedDaypart && selectedTimeSlot
-              ? "Delivery time: " + selectedDaypart.value + ", " + selectedTimeSlot.value + " (all delivery dates)"
-              : "",
-            "Price: " + selectedPlan.price,
-          ].filter(Boolean).join("\n");
-          subscriptionWhatsAppLink.href =
-            "https://wa.me/918296196499?text=" + encodeURIComponent(message);
-
-          var customizationMessage =
-            "Hi House Of Bowls! I would like help customizing the delivery dates for " +
-            selectedPlan.name + " (" + selectedPlan.duration + " days, " + selectedPlan.period + ").";
-          if (chosenBowl) {
-            customizationMessage += " Bowl: " + chosenBowl + ".";
-          }
-          if (selectedDaypart && selectedTimeSlot) {
-            customizationMessage +=
-              " Preferred delivery time: " + selectedDaypart.value + ", " + selectedTimeSlot.value + ".";
-          }
-          subscriptionCustomDatesLink.href =
-            "https://wa.me/918296196499?text=" + encodeURIComponent(customizationMessage);
-        }
-
-        function updateMinimumDate() {
-          var todayInIST = parseDateInput(dateInputFormatter.format(new Date()));
-          todayInIST.setUTCDate(todayInIST.getUTCDate() + 2);
-          subscriptionNativeDatePicker.min = toDateInputValue(todayInIST);
-        }
-
-        function setDefaultStartDate() {
-          var defaultDate = parseDateInput(subscriptionNativeDatePicker.min);
-          subscriptionNativeDatePicker.value = subscriptionNativeDatePicker.min;
-          subscriptionStartDate.value = formatSubscriptionDate(defaultDate);
-          subscriptionStartDate.setCustomValidity("");
+        subscriptionStartDate.setCustomValidity(message);
+        if (message) {
+          subscriptionStartDate.setAttribute("aria-invalid", "true");
+        } else {
           subscriptionStartDate.removeAttribute("aria-invalid");
         }
+        return !message;
+      }
 
-        updateMinimumDate();
-        setDefaultStartDate();
-        renderSubscriptionPlans();
+      function sanitizeCustomerText(value) {
+        return value
+          .replace(/[<>]/g, "")
+          .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, "")
+          .replace(/\t/g, " ")
+          .replace(/\r\n?/g, " ")
+          .replace(/\s+/g, " ")
+          .trim();
+      }
 
-        subscriptionPlansGrid.querySelectorAll(".plan-prices .price-pill").forEach(function (button) {
-          button.addEventListener("click", function () {
-            var plan = subscriptionPlans.find(function (item) {
-              return item.id === button.dataset.planId;
-            });
-            var term = subscriptionTerms.find(function (item) {
-              return item.duration === Number(button.dataset.duration);
-            });
-            if (!plan || !term) {
-              throw new Error("Subscription plan data is missing for the selected price.");
-            }
+      function validatePlainTextField(field, label) {
+        var message = "";
+        if (field.value.length > field.maxLength) {
+          message = label + " must be no more than " + field.maxLength + " characters.";
+        } else if (/[<>]/.test(field.value)) {
+          message = label + " must be plain text; HTML tags and code are not allowed.";
+        } else if (/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/.test(field.value)) {
+          message = label + " cannot contain control characters.";
+        }
 
-            selectedPlan = {
-              name: plan.title,
-              duration: term.duration,
-              period: term.period,
-              price: button.dataset.price,
-            };
-            var showBowlOptions = Boolean(plan.bowlOptions);
-            subscriptionBowlField.hidden = !showBowlOptions;
-            subscriptionBowlField.disabled = !showBowlOptions;
-            if (showBowlOptions) {
-              subscriptionBowlField.querySelectorAll('input[name="subscriptionBowl"]').forEach(function (input) {
-                input.checked = input.value === selectedBowl;
-              });
-            }
-            subscriptionSelectedPlan.textContent = selectedPlan.name;
-            subscriptionSelectedTerm.textContent =
-              selectedPlan.duration + " days · " + selectedPlan.period;
-            var discountPercent = Number(button.dataset.discountPercent);
-            var showDiscount = discountPercent > 0;
-            subscriptionOriginalPriceItem.hidden = !showDiscount;
-            subscriptionSelectedOriginalPrice.textContent = button.dataset.originalPrice;
-            subscriptionSelectedPrice.textContent = selectedPlan.price;
-            subscriptionSelectedDiscount.hidden = !showDiscount;
-            subscriptionSelectedDiscount.textContent = showDiscount
-              ? "You Save " + formatSubscriptionPrice(
-                Number(button.dataset.originalPrice.replace(/[^\d]/g, "")) -
-                Number(button.dataset.price.replace(/[^\d]/g, ""))
-              )
-              : "";
+        field.setCustomValidity(message);
+        if (message) {
+          field.setAttribute("aria-invalid", "true");
+        } else {
+          field.removeAttribute("aria-invalid");
+        }
+        return !message;
+      }
 
-            updateMinimumDate();
-            var enteredStartDate = parseSubscriptionDate(subscriptionStartDate.value);
-            if (!enteredStartDate || enteredStartDate.value < subscriptionNativeDatePicker.min) {
-              setDefaultStartDate();
-            } else {
-              subscriptionNativeDatePicker.value = enteredStartDate.value;
-            }
+      function updateWhatsAppLink() {
+        var dateRange = getSelectedDateRange();
+        if (!dateRange) return;
 
-            updateSelectedDates();
-            subscriptionDialog.showModal();
+        var startDate = dateRange.startDate;
+        var endDate = dateRange.endDate;
+        var address = sanitizeCustomerText(subscriptionCustomerAddress.value);
+        var specialInstructions = sanitizeCustomerText(subscriptionSpecialInstructions.value);
+        var selectedDaypart = subscriptionForm.querySelector('input[name="subscriptionDaypart"]:checked');
+        var selectedTimeSlot = subscriptionForm.querySelector('input[name="subscriptionTimeSlot"]:checked');
+
+        var chosenBowl = subscriptionBowlField.disabled ? "" : selectedBowl;
+        var message = [
+          "Hi HOB! I would like to start a subscription.\n",
+          "Name: " + subscriptionCustomerName.value.trim(),
+          "Phone: +91 " + subscriptionCustomerPhone.value.trim(),
+          "Address: " + address,
+          specialInstructions ? "Add-ons & Special Instructions: " + specialInstructions : "",
+
+          "\nPlan details:",
+          "Plan: " + selectedPlan.name,
+          chosenBowl ? "Bowl: " + chosenBowl : "",
+          "Duration: " + selectedPlan.duration + " days (" + selectedPlan.period + ")",
+          "Delivery dates: from " + formatSubscriptionDate(startDate) +
+          " to " + formatSubscriptionDate(endDate),
+          selectedDaypart && selectedTimeSlot
+            ? "Delivery time: " + selectedDaypart.value + ", " + selectedTimeSlot.value + " (all delivery dates)"
+            : "",
+          "Price: " + selectedPlan.price,
+        ].filter(Boolean).join("\n");
+        subscriptionWhatsAppLink.href =
+          "https://wa.me/918296196499?text=" + encodeURIComponent(message);
+
+        var customizationMessage =
+          "Hi HOB! I would like help customizing the delivery dates for " +
+          selectedPlan.name + " (" + selectedPlan.duration + " days, " + selectedPlan.period + ").";
+        if (chosenBowl) {
+          customizationMessage += " Bowl: " + chosenBowl + ".";
+        }
+        if (selectedDaypart && selectedTimeSlot) {
+          customizationMessage +=
+            " Preferred delivery time: " + selectedDaypart.value + ", " + selectedTimeSlot.value + ".";
+        }
+        subscriptionCustomDatesLink.href =
+          "https://wa.me/918296196499?text=" + encodeURIComponent(customizationMessage);
+      }
+
+      function updateMinimumDate() {
+        var todayInIST = parseDateInput(dateInputFormatter.format(new Date()));
+        todayInIST.setUTCDate(todayInIST.getUTCDate() + 2);
+        subscriptionNativeDatePicker.min = toDateInputValue(todayInIST);
+      }
+
+      function setDefaultStartDate() {
+        var defaultDate = parseDateInput(subscriptionNativeDatePicker.min);
+        subscriptionNativeDatePicker.value = subscriptionNativeDatePicker.min;
+        subscriptionStartDate.value = formatSubscriptionDate(defaultDate);
+        subscriptionStartDate.setCustomValidity("");
+        subscriptionStartDate.removeAttribute("aria-invalid");
+      }
+
+      updateMinimumDate();
+      setDefaultStartDate();
+      renderSubscriptionPlans();
+
+      subscriptionPlansGrid.querySelectorAll(".plan-prices .price-pill").forEach(function (button) {
+        button.addEventListener("click", function () {
+          var plan = subscriptionPlans.find(function (item) {
+            return item.id === button.dataset.planId;
           });
-        });
+          var term = subscriptionTerms.find(function (item) {
+            return item.duration === Number(button.dataset.duration);
+          });
+          if (!plan || !term) {
+            throw new Error("Subscription plan data is missing for the selected price.");
+          }
 
-        subscriptionStartDate.addEventListener("input", function () {
-          subscriptionStartDate.setCustomValidity("");
-          subscriptionStartDate.removeAttribute("aria-invalid");
-          var parsedDate = parseSubscriptionDate(subscriptionStartDate.value);
-          subscriptionNativeDatePicker.value = parsedDate ? parsedDate.value : "";
-          updateSelectedDates();
-        });
-        subscriptionStartDate.addEventListener("change", function () {
-          validateSubscriptionStartDate();
-          updateSelectedDates();
-        });
-        subscriptionStartDate.addEventListener("blur", validateSubscriptionStartDate);
-        subscriptionDatePickerButton.addEventListener("click", function () {
-          if (typeof subscriptionNativeDatePicker.showPicker === "function") {
-            subscriptionNativeDatePicker.showPicker();
+          selectedPlan = {
+            name: plan.title,
+            duration: term.duration,
+            period: term.period,
+            price: button.dataset.price,
+          };
+          var showBowlOptions = Boolean(plan.bowlOptions);
+          subscriptionBowlField.hidden = !showBowlOptions;
+          subscriptionBowlField.disabled = !showBowlOptions;
+          if (showBowlOptions) {
+            subscriptionBowlField.querySelectorAll('input[name="subscriptionBowl"]').forEach(function (input) {
+              input.checked = input.value === selectedBowl;
+            });
+          }
+          subscriptionSelectedPlan.textContent = selectedPlan.name;
+          subscriptionSelectedTerm.textContent =
+            selectedPlan.duration + " days · " + selectedPlan.period;
+          var discountPercent = Number(button.dataset.discountPercent);
+          var showDiscount = discountPercent > 0;
+          subscriptionOriginalPriceItem.hidden = !showDiscount;
+          subscriptionSelectedOriginalPrice.textContent = button.dataset.originalPrice;
+          subscriptionSelectedPrice.textContent = selectedPlan.price;
+          subscriptionSelectedDiscount.hidden = !showDiscount;
+          subscriptionSelectedDiscount.textContent = showDiscount
+            ? "You Save " + formatSubscriptionPrice(
+              Number(button.dataset.originalPrice.replace(/[^\d]/g, "")) -
+              Number(button.dataset.price.replace(/[^\d]/g, ""))
+            )
+            : "";
+
+          updateMinimumDate();
+          var enteredStartDate = parseSubscriptionDate(subscriptionStartDate.value);
+          if (!enteredStartDate || enteredStartDate.value < subscriptionNativeDatePicker.min) {
+            setDefaultStartDate();
           } else {
-            subscriptionNativeDatePicker.focus();
-            subscriptionNativeDatePicker.click();
+            subscriptionNativeDatePicker.value = enteredStartDate.value;
           }
-        });
-        subscriptionNativeDatePicker.addEventListener("change", function () {
-          if (!subscriptionNativeDatePicker.value) return;
-          subscriptionStartDate.value = formatSubscriptionDate(
-            parseDateInput(subscriptionNativeDatePicker.value)
-          );
-          validateSubscriptionStartDate();
+
           updateSelectedDates();
+          subscriptionDialog.showModal();
         });
-        subscriptionDaypartField.addEventListener("change", function (event) {
-          if (event.target.matches('input[name="subscriptionDaypart"]')) {
-            renderSubscriptionTimeSlots(event.target.value);
-            updateWhatsAppLink();
-          }
-        });
-        subscriptionTimeSlotOptions.addEventListener("change", updateWhatsAppLink);
-        [subscriptionCustomerName, subscriptionCustomerPhone].forEach(function (field) {
-          field.addEventListener("input", updateWhatsAppLink);
-          field.addEventListener("change", updateWhatsAppLink);
-        });
-        [
-          { field: subscriptionCustomerAddress, label: "Full address" },
-          { field: subscriptionSpecialInstructions, label: "Add-ons and special instructions" },
-        ].forEach(function (entry) {
-          entry.field.addEventListener("input", function () {
-            entry.field.setCustomValidity("");
-            entry.field.removeAttribute("aria-invalid");
-            updateWhatsAppLink();
-          });
-          entry.field.addEventListener("change", updateWhatsAppLink);
-          entry.field.addEventListener("blur", function () {
-            validatePlainTextField(entry.field, entry.label);
-          });
-        });
-        subscriptionBowlField.addEventListener("change", function (event) {
-          if (event.target.matches('input[name="subscriptionBowl"]')) {
-            selectedBowl = event.target.value;
-          }
+      });
+
+      subscriptionStartDate.addEventListener("input", function () {
+        subscriptionStartDate.setCustomValidity("");
+        subscriptionStartDate.removeAttribute("aria-invalid");
+        var parsedDate = parseSubscriptionDate(subscriptionStartDate.value);
+        subscriptionNativeDatePicker.value = parsedDate ? parsedDate.value : "";
+        updateSelectedDates();
+      });
+      subscriptionStartDate.addEventListener("change", function () {
+        validateSubscriptionStartDate();
+        updateSelectedDates();
+      });
+      subscriptionStartDate.addEventListener("blur", validateSubscriptionStartDate);
+      subscriptionDatePickerButton.addEventListener("click", function () {
+        if (typeof subscriptionNativeDatePicker.showPicker === "function") {
+          subscriptionNativeDatePicker.showPicker();
+        } else {
+          subscriptionNativeDatePicker.focus();
+          subscriptionNativeDatePicker.click();
+        }
+      });
+      subscriptionNativeDatePicker.addEventListener("change", function () {
+        if (!subscriptionNativeDatePicker.value) return;
+        subscriptionStartDate.value = formatSubscriptionDate(
+          parseDateInput(subscriptionNativeDatePicker.value)
+        );
+        validateSubscriptionStartDate();
+        updateSelectedDates();
+      });
+      subscriptionDaypartField.addEventListener("change", function (event) {
+        if (event.target.matches('input[name="subscriptionDaypart"]')) {
+          renderSubscriptionTimeSlots(event.target.value);
+          updateWhatsAppLink();
+        }
+      });
+      subscriptionTimeSlotOptions.addEventListener("change", updateWhatsAppLink);
+      [subscriptionCustomerName, subscriptionCustomerPhone].forEach(function (field) {
+        field.addEventListener("input", updateWhatsAppLink);
+        field.addEventListener("change", updateWhatsAppLink);
+      });
+      [
+        { field: subscriptionCustomerAddress, label: "Full address" },
+        { field: subscriptionSpecialInstructions, label: "Add-ons and special instructions" },
+      ].forEach(function (entry) {
+        entry.field.addEventListener("input", function () {
+          entry.field.setCustomValidity("");
+          entry.field.removeAttribute("aria-invalid");
           updateWhatsAppLink();
         });
-        subscriptionForm.addEventListener("submit", function (event) {
+        entry.field.addEventListener("change", updateWhatsAppLink);
+        entry.field.addEventListener("blur", function () {
+          validatePlainTextField(entry.field, entry.label);
+        });
+      });
+      subscriptionBowlField.addEventListener("change", function (event) {
+        if (event.target.matches('input[name="subscriptionBowl"]')) {
+          selectedBowl = event.target.value;
+        }
+        updateWhatsAppLink();
+      });
+      subscriptionForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+      });
+      subscriptionWhatsAppLink.addEventListener("click", function (event) {
+        validateSubscriptionStartDate();
+        validatePlainTextField(subscriptionCustomerAddress, "Full address");
+        validatePlainTextField(subscriptionSpecialInstructions, "Add-ons and special instructions");
+        if (!subscriptionForm.reportValidity()) {
           event.preventDefault();
-        });
-        subscriptionWhatsAppLink.addEventListener("click", function (event) {
-          validateSubscriptionStartDate();
-          validatePlainTextField(subscriptionCustomerAddress, "Full address");
-          validatePlainTextField(subscriptionSpecialInstructions, "Add-ons and special instructions");
-          if (!subscriptionForm.reportValidity()) {
-            event.preventDefault();
-          }
-        });
-      })();
-    </script>
-    <script>
-      (function () {
-        var btn = document.getElementById("themeToggle");
-        var sun = document.getElementById("themeIconSun");
-        var moon = document.getElementById("themeIconMoon");
-        function syncIcons() {
+        }
+      });
+    })();
+  </script>
+  <script>
+    (function () {
+      var btn = document.getElementById("themeToggle");
+      var sun = document.getElementById("themeIconSun");
+      var moon = document.getElementById("themeIconMoon");
+      function syncIcons() {
+        var isDark = document.documentElement.classList.contains("dark");
+        if (sun) sun.style.display = isDark ? "block" : "none";
+        if (moon) moon.style.display = isDark ? "none" : "block";
+      }
+      syncIcons();
+      if (btn) {
+        btn.addEventListener("click", function () {
+          document.documentElement.classList.toggle("dark");
           var isDark = document.documentElement.classList.contains("dark");
-          if (sun) sun.style.display = isDark ? "block" : "none";
-          if (moon) moon.style.display = isDark ? "none" : "block";
-        }
-        syncIcons();
-        if (btn) {
-          btn.addEventListener("click", function () {
-            document.documentElement.classList.toggle("dark");
-            var isDark = document.documentElement.classList.contains("dark");
-            try {
-              localStorage.setItem("hob_simple_theme", isDark ? "dark" : "light");
-            } catch (e) {}
-            syncIcons();
-          });
-        }
-      })();
-    </script>
-  </body>
+          try {
+            localStorage.setItem("hob_simple_theme", isDark ? "dark" : "light");
+          } catch (e) { }
+          syncIcons();
+        });
+      }
+    })();
+  </script>
+</body>
+
 </html>

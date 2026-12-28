@@ -145,6 +145,11 @@ html.dark .brand-logo-dark {
   white-space: nowrap;
 }
 
+.brand-name-main {
+  color: var(--accent);
+}
+
+
 .nav-links, .nav-actions {
   display: flex;
   align-items: center;
@@ -1023,6 +1028,7 @@ html.dark .brand-logo-dark {
   align-items: center;
   gap: 0.4rem;
   margin-block-start: 0.7rem;
+  margin-block-end: 0.5rem;
 }
 
 .subscription-dialog-price-item {
@@ -1690,6 +1696,10 @@ html.dark .brand-logo-dark {
   .hero-desc {
     max-inline-size: 100%;
     font-size: clamp(0.95rem, 2.5vw, 1rem);
+  }
+
+  .hero-social {
+    display: none;
   }
 
   .hero-buttons {
